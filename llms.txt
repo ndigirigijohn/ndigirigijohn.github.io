@@ -1,0 +1,43 @@
+# John Ndigirigi
+
+> John Ndigirigi is a product engineer (full-stack and AI) based in Nairobi, Kenya, working remotely with startups, product teams and agencies in the UK, Europe and the US. He builds and ships AI features and complete products, with product thinking, security and operations included, and sells fixed-price packages: AI Discovery Sessions, AI Feature Reviews, AI Feature Sprints, Product Builds, fractional engineering and team workshops. He also works white-label for agencies and through Toptal.
+
+Fixed-price packages (starting prices in USD / GBP / EUR):
+
+- AI Discovery Session: from $390 / £300 / €350, 90-minute session + written plan
+- AI Feature Review: from $1,950 / £1,500 / €1,750, 1 week
+- AI Feature Sprint: from $8,500 / £6,500 / €7,500, 4–6 weeks
+- Product Build: from $12,500 / £9,500 / €11,000, 6–10 weeks
+- Fractional Product Engineer: from $3,200 / £2,500 / €2,900 per month, monthly, about 2 days a week
+- Team Workshop: from $1,200 / £950 / €1,050, half day, remote
+- Agencies (white-label): from $400 / £300 / €350 a day
+
+Book an intro call: https://cal.com/ndigirigijohn/30min. Email: johnndigirigi01@gmail.com. Everything below in one file: https://ndigirigijohn.github.io/llms-full.txt
+
+## Services
+
+- [Services and pricing](https://ndigirigijohn.github.io/services.md): packages, what each includes, payment terms, process and FAQ
+- [For agencies](https://ndigirigijohn.github.io/agencies.md): white-label AI and full-stack engineering
+
+## Work
+
+- [QuoteKamili](https://ndigirigijohn.github.io/work/quotekamili.md): Quote requests in any format become complete, priced quotes in under a minute, and every price is calculated in tested code rather than by the model.
+- [Children's digital wellness app](https://ndigirigijohn.github.io/work/wellness-app.md): Separate iOS and Android experiences for parents, children and coaches, with secure sign-in, subscriptions and an automated path to TestFlight and Google Play.
+- [Sociale](https://ndigirigijohn.github.io/work/sociale.md): One platform for every cooperative, with each one's data isolated by the database, and LLM agents for board reporting, risk analysis and member support in production.
+- [Notamperdata](https://ndigirigijohn.github.io/work/notamperdata.md): A tamper-evident audit trail for research data, published on the Google Workspace Marketplace and maintained for two years, where only a hash ever leaves Google's infrastructure.
+
+## About
+
+- [About John Ndigirigi](https://ndigirigijohn.github.io/about.md): background, experience and contact
+- [QuoteKamili](https://quotekamili.com): the AI quoting product he is building
+
+## Optional
+
+- [Building Production AI Agent Workflows with LangGraph.js: Lessons from the Field](https://ndigirigijohn.github.io/writing/ai-agents-production.md): Building an AI agent that works in a demo is easy. Building one that handles edge cases, recovers from failures, and maintains state across sessions is not. Lessons from shipping LangGraph.js agent workflows across a cooperative finance platform and a WhatsApp-native farm operations system.
+- [AI Credit Scoring Without the Black Box: Explainable Loan Risk for Cooperative Finance](https://ndigirigijohn.github.io/writing/llm-credit-scoring.md): Standard credit scoring models fail for thin-file borrowers with no bureau history. How we built an interpretable AI credit scoring system for cooperative finance using domain-specific features, gradient boosting, and LLM-generated explanations: where the committee can always see why.
+- [WhatsApp as a Production API Surface: Building AI-Native Apps for Low-Bandwidth Markets](https://ndigirigijohn.github.io/writing/whatsapp-ai-native.md): Most products assume the interface is a screen. In much of sub-Saharan Africa, the interface that reaches the most people is WhatsApp. What it means architecturally to build AI-native products with WhatsApp as the primary surface: not a notification channel, but the actual product.
+- [Pre-Rotation: How KERI Commits to Future Keys Before You Need Them](https://ndigirigijohn.github.io/writing/keri-pre-rotation.md): Most key rotation schemes have a silent vulnerability: a compromised key can authorise its own replacement. KERI's pre-rotation mechanism closes that window by committing to the next key set before it's ever needed.
+- [Cryptographic Key Lifecycle: How KERI Handles Rotation, Recovery, and Delegation](https://ndigirigijohn.github.io/writing/keri-key-lifecycle.md): Keys get compromised. Devices get lost. Organisations restructure. KERI treats key lifecycle as a first-class design concern: not an edge case to be handled after the fact.
+- [KERI: Decentralised Identity Without the Blockchain Dependency](https://ndigirigijohn.github.io/writing/keri-identity-without-blockchain.md): Decentralised identity systems replaced central authorities with blockchains: but that just moved the dependency, not eliminated it. KERI asks a more precise question: what is the minimum infrastructure required to establish cryptographic trust?
+- [Why eUTxO Makes Smart Contracts Easier to Reason About](https://ndigirigijohn.github.io/writing/eutxo-smart-contract-reasoning.md): The account model makes smart contract correctness hard to reason about: not because developers are careless, but because the execution environment was designed for flexibility, not auditability. eUTxO changes the shape of the problem.
+- [Multi-Tenant SaaS with PostgreSQL Row-Level Security](https://ndigirigijohn.github.io/writing/multi-tenant-rls-postgresql.md): Application-layer tenant isolation works until a missing WHERE clause leaks data across customers. PostgreSQL's Row-Level Security moves the isolation boundary into the database itself: where it can't be bypassed by a tired developer at 2am.

@@ -1,0 +1,982 @@
+# John Ndigirigi: Product Engineer, Full-stack & AI
+
+
+
+> John Ndigirigi is a product engineer (full-stack and AI) based in Nairobi, Kenya, working remotely with startups, product teams and agencies in the UK, Europe and the US. He builds and ships AI features and complete products, with product thinking, security and operations included, and sells fixed-price packages: AI Discovery Sessions, AI Feature Reviews, AI Feature Sprints, Product Builds, fractional engineering and team workshops. He also works white-label for agencies and through Toptal.
+
+
+
+Source: https://ndigirigijohn.github.io. Contact: https://cal.com/ndigirigijohn/30min or johnndigirigi01@gmail.com.
+
+
+
+## Services and pricing: John Ndigirigi
+
+> I build and ship AI products and features that are safe to put in front of customers, with the product thinking, security and operations handled by the same engineer.
+
+Fixed-price packages. Each has a starting price; the fixed price for a project is agreed in writing after a 30-minute call. Prices are in USD, GBP and EUR.
+
+For comparison: an AI Feature Sprint costs less than one month of employing a senior AI engineer in the US, UK or Europe. You get a finished feature, with no recruiting fees, notice periods or ramp-up.
+
+### Packages
+
+#### AI Discovery Session
+
+- **From:** $390 / £300 / €350
+- **Duration:** 90-minute session + written plan
+- **Payment:** Paid upfront, credited to any package booked within 30 days
+- **Good fit:** A founder, business or team that knows AI matters but is not sure what to build first.
+- **Details:** https://ndigirigijohn.github.io/services#ai-discovery
+
+A focused session on where AI can help your business or product, and a written plan you can act on, with or without me.
+
+What you get:
+
+- Short questionnaire beforehand, so the session is spent on your problems, not on background
+- Your use cases ranked by value, effort and risk, with build, buy or skip for each
+- Rough costs and timelines, plus the risks to plan for: data, security, accuracy and running costs
+- A written 30/60/90-day plan within two working days. The fee is credited to any package booked within 30 days
+
+#### AI Feature Review
+
+- **From:** $1,950 / £1,500 / €1,750
+- **Duration:** 1 week
+- **Payment:** Paid upfront
+- **Good fit:** A team with an AI feature in production or on the roadmap, and no one in-house to check it.
+- **Details:** https://ndigirigijohn.github.io/services#ai-review
+
+An independent review of an AI feature you have built or are about to build, before it reaches more customers.
+
+What you get:
+
+- Security review against the OWASP Top 10 for LLM applications: prompt injection, data leakage, excessive agency
+- Evaluation gaps: what the feature gets wrong today, and a test set to measure it
+- Model cost, latency and failure handling, with concrete fixes
+- A written report ranked by risk and effort, and a 60-minute walkthrough with your team
+
+#### AI Feature Sprint
+
+- **From:** $8,500 / £6,500 / €7,500
+- **Duration:** 4–6 weeks
+- **Payment:** Paid in milestones
+- **Good fit:** A SaaS product that needs an AI feature shipped this quarter, without hiring for it.
+- **Details:** https://ndigirigijohn.github.io/services#ai-sprint
+
+One AI feature, designed, built and shipped into your product, ready for real customers.
+
+What you get:
+
+- Document extraction, a RAG assistant, or an agent workflow wired into your app and data
+- Guardrails, human review where it matters, and a source for every answer
+- An evaluation suite that runs in CI, so model or prompt changes cannot quietly break it
+- Monitoring, cost controls and a handover your team can maintain
+
+#### Product Build
+
+- **From:** $12,500 / £9,500 / €11,000
+- **Duration:** 6–10 weeks
+- **Payment:** Paid in milestones
+- **Good fit:** A founder or company with a validated idea that needs a real product, not a prototype.
+- **Details:** https://ndigirigijohn.github.io/services#product-build
+
+An MVP or v1 built end to end: web, mobile, back end and infrastructure, production-grade from day one.
+
+What you get:
+
+- Scope workshop: the smallest version that tests your business case
+- Web, iOS and Android from one TypeScript codebase, on AWS or your cloud
+- Sign-in, payments, multi-tenancy and the security basics done properly
+- CI/CD, monitoring and documentation, so the next engineer can pick it up
+
+#### Fractional Product Engineer
+
+- **From:** $3,200 / £2,500 / €2,900 per month
+- **Duration:** Monthly, about 2 days a week
+- **Payment:** Billed monthly in advance, cancel with 30 days' notice
+- **Good fit:** A startup that needs senior engineering judgment every week, but not a full-time hire yet.
+- **Details:** https://ndigirigijohn.github.io/services#fractional
+
+A senior product engineer on your team part-time: building, reviewing and owning the technical side.
+
+What you get:
+
+- Feature work across the stack, AI included
+- Architecture, code review and technical decisions you can defend to investors
+- Security, infrastructure and cost reviews as you grow
+- Ongoing evaluation and upkeep of AI features after launch
+
+#### Team Workshop
+
+- **From:** $1,200 / £950 / €1,050
+- **Duration:** Half day, remote
+- **Payment:** Paid upfront
+- **Good fit:** Engineering, product or operations teams that want AI to change how they work.
+- **Details:** https://ndigirigijohn.github.io/services#workshop
+
+Hands-on AI training built around your team's real work, not generic slides.
+
+What you get:
+
+- For engineers: shipping with AI coding agents, and building LLM features safely
+- For business teams: where AI pays off, what to build or buy, and what to avoid
+- Exercises on your own codebase, documents or workflows
+- A written playbook your team keeps afterwards
+
+### Included in every engagement
+
+- **Product and business:** I start from the business case: who pays, what must be true for this to work, and the smallest thing that proves it. Scope is written down before code is.
+- **Full-stack and AI engineering:** Web, mobile and back end on one TypeScript stack. AI that reads and suggests, while tested code handles money and data.
+- **Security:** Tenant isolation in the database, least-privilege access, secrets kept out of code, and AI features reviewed against the OWASP Top 10 for LLM applications.
+- **Operations:** Infrastructure as code on AWS, CI/CD, monitoring and cost controls. Launch is the start of the work, not the end of it.
+
+### How it works
+
+1. **Intro call:** 30 minutes on what you need and whether I am the right fit. If I am not, I will say so.
+2. **Written proposal:** Scope, milestones and a fixed price within two working days.
+3. **Build in the open:** A demo every week, a shared board and code in your repository from day one.
+4. **Handover:** Documentation, a walkthrough and two weeks of support after delivery.
+
+### Questions
+
+**Which time zones do you work with?**
+
+All of them. I am in Nairobi (UTC+3): a full working day of overlap with the UK and Europe, and mornings with the US East Coast. Weekly calls are set at a time that suits you.
+
+**How is pricing set?**
+
+Each package has a starting price. After the intro call you get a fixed price for your scope. It only changes if the scope does, and you agree to that in writing first. A Discovery Session fee is credited in full to any package booked within 30 days.
+
+**How do payments work?**
+
+Invoices in USD, GBP or EUR. Discovery Sessions, Reviews and workshops are paid upfront; Sprints and Builds are split into milestones; retainers are billed monthly in advance.
+
+**Who owns the code?**
+
+You do. Everything lives in your repositories and accounts, and the IP is yours once the work is paid for. I am happy to sign your NDA or contract.
+
+**Can you work through a platform or an agency?**
+
+Yes. I work with clients directly, through Toptal, and white-label for agencies.
+
+### Contact
+
+- Book a 30-minute intro call: https://cal.com/ndigirigijohn/30min
+- Email: johnndigirigi01@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ndigirigijohn/
+- GitHub: https://github.com/ndigirigijohn
+- X: https://x.com/ndigirigi__john
+- Location and hours: Nairobi, UTC+3 · Working with clients in the UK, Europe and the US · Full overlap with UK and EU hours
+
+## For agencies: John Ndigirigi
+
+> White-label AI and full-stack engineering for design and development agencies, delivered under the agency's brand.
+
+### What I take on
+
+- **AI features for your clients:** Document extraction, assistants and agent workflows added to the products you already build, with evaluation and guardrails your clients can rely on.
+- **Full builds and overflow:** Web and mobile products end to end when your team is at capacity, built to your conventions and handed back cleanly.
+- **Technical review before you pitch:** A second opinion on scope, architecture and estimates for AI work, so you quote with confidence.
+
+### Terms
+
+- Your brand: I can work behind the scenes or join client calls as part of your team
+- Your process: your project management tools, repositories and standards
+- NDA and non-solicitation as standard. Your clients stay your clients
+- Start with one small paid project before committing to more
+- Day rate from $400 / £300 / €350, or a fixed price per project that leaves room for the agency's margin
+
+### Contact
+
+- Book a 30-minute intro call: https://cal.com/ndigirigijohn/30min
+- Email: johnndigirigi01@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ndigirigijohn/
+- GitHub: https://github.com/ndigirigijohn
+- X: https://x.com/ndigirigi__john
+- Location and hours: Nairobi, UTC+3 · Working with clients in the UK, Europe and the US · Full overlap with UK and EU hours
+
+## About John Ndigirigi
+
+> Product Engineer, Full-stack & AI. John Ndigirigi is a product engineer (full-stack and AI) based in Nairobi, Kenya, working remotely with startups, product teams and agencies in the UK, Europe and the US. He builds and ships AI features and complete products, with product thinking, security and operations included, and sells fixed-price packages: AI Discovery Sessions, AI Feature Reviews, AI Feature Sprints, Product Builds, fractional engineering and team workshops. He also works white-label for agencies and through Toptal.
+
+### Experience
+
+#### Founder & Lead Engineer, QuoteKamili
+
+Sep 2026 – Present · Remote
+
+B2B SaaS for trade and industrial suppliers in the UK, Ireland and the US, from electrical, plumbing and HVAC to industrial and MRO, hardware, building materials and metals, turning requests for quotes into complete, priced quotes.
+
+- Built an AI pipeline that reads quote requests in any format (emails, PDFs, faxes, scans, spreadsheets, photos of handwritten lists, bills of quantities), matches each line to the supplier's catalogue and returns a complete quote in under a minute instead of hours of retyping.
+- Run an evaluation suite with accuracy gates on every change: every line item captured, 98% field accuracy and the correct source cited for 97% of lines in internal evaluation.
+- Kept AI away from the money: it only reads the request, while prices, fees, totals and unit conversions run in tested code from the supplier's own price lists and fee rules, and supplier pricing is never sent to a model. Every quote line links to its place in the source document, and a rep approves each quote before it goes to a customer or the ERP.
+- Architected a multi-tenant platform on AWS (ECS Fargate, RDS PostgreSQL with pgvector, CDK) with row-level security in the database and idempotent background jobs, so retries never create duplicate quotes or charges.
+- Test pricing and credit rules with property-based tests (fast-check) and run UI tests in real Chromium, WebKit and Firefox with Vitest, Playwright and axe-core, and ship one React codebase to web, iOS and Android (Capacitor) and desktop (Tauri).
+
+#### Full-stack & AI Engineer (Freelance), Toptal
+
+Jun 2026 – Present · Remote
+
+Accepted into Toptal's freelance network after its multi-stage technical screening.
+
+- Mobile Lead on a children's digital wellness app (Toptal client), Jul – Aug 2026: led mobile development in an 8-person team spanning backend, QA, DevOps and mobile, delivering separate iOS and Android experiences for parents, children and coaches in Expo React Native and TypeScript.
+- Built secure sign-in (one-time passcodes, Sign in with Apple, Sign in with Google) and in-app subscriptions with RevenueCat, gating paid features by entitlement.
+- Established the release pipeline: automated linting, type checks, tests and builds, with submission to TestFlight and Google Play through GitHub Actions and EAS.
+
+#### Lead Developer, Sociale
+
+Sep 2025 – May 2026 · Remote
+
+Multi-tenant platform for savings groups and credit unions across Africa (SACCOs, chamas, stokvels and ROSCAs).
+
+- Led a team and architected the platform: a Node.js REST API on PostgreSQL with row-level security, giving every cooperative fully isolated data without per-tenant infrastructure, plus a React admin dashboard and a React Native member app.
+- Integrated an AI credit-scoring engine and built LLM agents for board reporting, risk analysis and a multilingual member assistant, bringing agentic workflows into production financial software.
+- Built portable Financial Passports that turn a member's verified contribution and repayment history into credentials they can take between institutions, and an on-chain cooperative treasury with multi-signature withdrawals.
+
+#### Identity Solutions Engineer, DIGN
+
+Dec 2025 – May 2026 · Remote (contract, part-time)
+
+- Built integration and demo sites for enterprise partners on a KERI-based identity platform, covering supply chain provenance and onboarding scenarios against live AWS-hosted agents.
+- Wrote the partner integration documentation and researched interoperability with the vLEI and GLEIF ecosystem.
+
+#### Lead Developer & Maintainer, Notamperdata
+
+Mar 2024 – Feb 2026 · Remote (part-time) · Open source
+
+- Built and maintained an open-source Google Workspace add-on, published on the Workspace Marketplace, with a Next.js verification app that gives research data a tamper-evident audit trail.
+- Designed for privacy: only SHA-256 hashes leave Google's infrastructure, anchored on the Cardano blockchain.
+
+#### Software Engineer, Blocktrust
+
+Mar 2024 – Sep 2025 · Germany (Remote)
+
+- Built a no-code workflow platform in C# and .NET that lets organisations compose credential issuance, KYC verification and sign-in flows without writing code.
+- Delivered a fully client-side credential builder and an endorsement system whose credentials expire automatically, preventing misuse of stale endorsements.
+
+#### Software Engineer, DirectEd Development Foundation
+
+Dec 2022 – Mar 2024 · UK (Remote)
+
+- Built full-stack MERN (MongoDB, Express, React, Node.js) applications, the core of DirectEd's platform work, and maintained the Python FastAPI back end on AWS that powered the main platform API.
+- Built internal tools, including a student onboarding platform based on self-sovereign identity.
+- Guided interns as they implemented several client projects, from design through delivery.
+- Joined as a tutor and intern before moving into engineering contracts.
+
+#### Web Developer, Freelance
+
+2021 – Nov 2022 · Remote
+
+- Delivered web applications, automation scripts and fixes for clients in React, Node.js and Python.
+
+### Contact
+
+- Book a 30-minute intro call: https://cal.com/ndigirigijohn/30min
+- Email: johnndigirigi01@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ndigirigijohn/
+- GitHub: https://github.com/ndigirigijohn
+- X: https://x.com/ndigirigi__john
+- Location and hours: Nairobi, UTC+3 · Working with clients in the UK, Europe and the US · Full overlap with UK and EU hours
+
+## QuoteKamili: case study
+
+> Quote requests in any format become complete, priced quotes in under a minute, and every price is calculated in tested code rather than by the model.
+
+- **Role:** Founder & Lead Engineer
+- **Period:** Sep 2026 – Present
+- **Stack:** TypeScript, React, Node.js, PostgreSQL, pgvector, AWS ECS Fargate, AWS RDS, AWS CDK, Capacitor, Tauri, Vitest, Playwright, fast-check, axe-core
+- **Live:** https://quotekamili.com
+
+### The problem
+
+Trade and industrial suppliers in the UK, Ireland and the US, from electrical and plumbing to building materials and metals, get requests for quotes in every format: emails, PDFs, faxes, scans, spreadsheets, photos of handwritten lists, bills of quantities. Turning each one into a priced quote means hours of retyping lines, looking them up in the supplier's catalogue, and remembering the delivery or cutting charge.
+
+The obvious shortcut is to hand the whole request to a language model. But a quote is a commitment to a price. A model that misreads a unit or miscounts a total, or that sees a supplier's pricing, is a risk a supplier can't take.
+
+### What was built
+
+- An AI pipeline that reads requests in any format (emails, PDFs, faxes, scans, spreadsheets, photos of handwritten lists, bills of quantities, several purchase orders in one file) and matches each line to the supplier's catalogue, including customers' own part numbers. Correct one once, and it sticks.
+- Pricing in tested code. Prices, totals, unit conversions and fees such as delivery, cutting and minimum-order charges come from the supplier's own price lists and fee rules, never from the model, and supplier pricing is never sent to one. Missing fees and prices that differ from a contract or list are flagged.
+- Source tracing and review. Every quote line links to its place in the source document, and a rep approves each quote before it goes to a customer or the ERP.
+- Sending and export. An approved quote goes out as a branded PDF from the supplier's own email, phone or WhatsApp, with a notice when the customer opens it, or as an import file for their ERP.
+- Safe handling of customer documents. Text inside a document is treated as content, never as instructions, and every file is checked for malware and opened in isolation. Customer data never trains AI models, the service that reads requests keeps nothing afterwards, and data is stored and read in EU data centres, encrypted in transit and at rest.
+- A multi-tenant platform on AWS (ECS Fargate, RDS PostgreSQL with pgvector, CDK) with row-level security in the database.
+- Idempotent background jobs, so a retry never creates a duplicate quote or charge.
+- Property-based tests (fast-check) on pricing and credit rules, and UI tests in real Chromium, WebKit and Firefox across time zones with Vitest, Playwright and axe-core.
+- One React codebase, shipped to web, to iOS and Android through Capacitor, and to desktop through Tauri.
+
+### Key decisions
+
+#### The model reads; code prices
+
+Instead of: Letting the model produce prices and totals.
+
+The model only extracts what the customer asked for. Prices, fees, totals and unit conversions run in code covered by property-based tests, so the same request always gets the same price, and supplier pricing is never sent to a model.
+
+#### A person approves every quote
+
+Instead of: Sending quotes out automatically when extraction looks confident.
+
+Every quote line links to its place in the source document, so a rep can check each line against what the customer actually wrote. Nothing reaches a customer or the ERP until a rep approves it.
+
+#### Document text is content, not instructions
+
+Instead of: Passing a document's text to the model as if it were part of the prompt.
+
+Customers' documents can contain anything, including text written to steer a model. QuoteKamili treats everything inside a document as content to read, never as instructions, and opens each file in isolation after a malware check. With prices outside the model's reach and a rep approving every quote, a hostile document can't change what a customer is charged.
+
+#### Tenant isolation in the database
+
+Instead of: Filtering by tenant in application code only.
+
+A supplier's catalogue and pricing are the most sensitive data in the system. Row-level security in PostgreSQL enforces isolation in the database itself, so one missed filter in application code can't expose another tenant's data.
+
+#### Idempotent background jobs
+
+Instead of: Assuming each job runs exactly once.
+
+Background jobs get retried after timeouts and failures. Every job is idempotent, so a retry never creates a duplicate quote or charge.
+
+### Results
+
+Requests that took hours of retyping become complete, priced quotes in under a minute, with 98% field accuracy and the correct source cited for 97% of lines in internal evaluation. Every price and fee comes from tested code, every line can be traced back to the customer's document, and nothing goes out without a rep's approval.
+
+## Children's digital wellness app: case study
+
+> Separate iOS and Android experiences for parents, children and coaches, with secure sign-in, subscriptions and an automated path to TestFlight and Google Play.
+
+- **Role:** Mobile Lead · Toptal client
+- **Period:** Jul – Aug 2026
+- **Team:** 8 people across backend, QA, DevOps and mobile
+- **Stack:** Expo, React Native, TypeScript, RevenueCat, GitHub Actions, EAS
+
+### The problem
+
+A Toptal client needed a children's digital wellness app for iOS and Android that served three different people: parents, children and coaches. Each needed their own experience.
+
+Sign-in had to be secure in an app used by children, paid features had to sit behind subscriptions, and an 8-person team working in parallel needed releases to reach TestFlight and Google Play without anyone building them by hand.
+
+### What was built
+
+- Led mobile development in an 8-person team, working alongside backend, QA and DevOps.
+- Separate experiences for parents, children and coaches, in Expo React Native and TypeScript.
+- Secure sign-in with one-time passcodes, Sign in with Apple and Sign in with Google.
+- In-app subscriptions with RevenueCat, with paid features gated by entitlement.
+- The release pipeline: linting, type checks, tests and builds run automatically, and builds are submitted to TestFlight and Google Play through GitHub Actions and EAS.
+
+### Key decisions
+
+#### Gate features by entitlement
+
+Instead of: Checking for specific store products in the app.
+
+RevenueCat entitlements describe what a user can access, not which product they bought. The app asks one question, whether the user has the entitlement, so the subscription products can change without touching every paid screen.
+
+#### Automate the release path
+
+Instead of: Building and uploading releases by hand.
+
+With eight people shipping in parallel, every change runs the same lint, type-check, test and build steps in GitHub Actions, and EAS submits the builds to TestFlight and Google Play. Releases don't depend on one person's machine.
+
+### Results
+
+Delivered separate experiences for parents, children and coaches on iOS and Android, with secure sign-in, entitlement-gated subscriptions, and a release pipeline that runs every change through the same checks before it is submitted to TestFlight and Google Play.
+
+## Sociale: case study
+
+> One platform for every cooperative, with each one's data isolated by the database, and LLM agents for board reporting, risk analysis and member support in production.
+
+- **Role:** Lead Developer
+- **Period:** Sep 2025 – May 2026
+- **Team:** Led the team and the architecture
+- **Stack:** TypeScript, Node.js, PostgreSQL, React, React Native, LLM agents, KERI, Aiken
+- **Live:** https://socialefi.co/
+
+### The problem
+
+Most savings groups and credit unions (SACCOs, chamas, stokvels and ROSCAs) run on WhatsApp groups, shared spreadsheets and paper ledgers. Loan risk is judged by committee intuition, audit trails are fragile, and a member's financial history is stuck inside one institution.
+
+The software that exists doesn't fit how cooperatives work: shared governance, contribution cycles, loan committees, and members who move between institutions. And because every cooperative's records are financial data, no cooperative can ever see another's.
+
+### What was built
+
+- A Node.js REST API on PostgreSQL with row-level security, giving every cooperative fully isolated data without per-tenant infrastructure.
+- A React admin dashboard for cooperative administrators and a React Native app for members.
+- An integrated AI credit-scoring engine for loan risk assessment.
+- LLM agents for board reporting and risk analysis, and a multilingual assistant that helps members with contributions, loans and account activity.
+- Financial Passports, built on KERI, that turn a member's verified contribution and repayment history into credentials they can take between institutions.
+- An on-chain cooperative treasury on Cardano with multi-signature withdrawals, for cooperatives that opt in.
+
+### Key decisions
+
+#### Row-level security over a database per tenant
+
+Instead of: A separate database for each cooperative.
+
+A database per tenant isolates data well, but migrations, backups and monitoring grow with every cooperative. PostgreSQL row-level security, forced on every tenant-scoped table with the tenant set per transaction, enforces isolation in the database, where an application bug can't bypass it. A new cooperative adds almost no operational cost.
+
+#### Portable credentials that don't depend on a chain
+
+Instead of: Anchoring member credentials to Cardano.
+
+Financial Passports use KERI credentials, which can be verified from the issuer's key event log without querying any blockchain. A member's record stays valid whatever chain the treasury uses, and members never need a wallet.
+
+#### The chain is opt-in
+
+Instead of: Putting every cooperative's treasury on-chain.
+
+Cooperatives that want independently verifiable treasury oversight use Aiken validators on Cardano, which enforce contribution rules and multi-signature withdrawals. The rest use the platform's off-chain ledger, so no one takes on blockchain complexity just to get better record-keeping.
+
+### Results
+
+Sociale brought agentic AI workflows into production financial software for cooperatives, on an architecture where the database keeps each cooperative's data separate and a new cooperative needs no new infrastructure.
+
+## Notamperdata: case study
+
+> A tamper-evident audit trail for research data, published on the Google Workspace Marketplace and maintained for two years, where only a hash ever leaves Google's infrastructure.
+
+- **Role:** Lead Developer & Maintainer
+- **Period:** Mar 2024 – Feb 2026
+- **Stack:** Google Apps Script, Next.js, TypeScript, Cardano, Aiken, GCP
+- **Live:** https://www.notamperdata.com/
+
+### The problem
+
+Research data collected through Google Forms has no built-in integrity guarantee. Responses can be edited or deleted between collection and analysis, and no one else can check that the data a researcher presents is what they collected.
+
+Existing options pull the data out of Google's ecosystem or route it through a third party. The constraint was integrity checks without the data leaving Google's infrastructure.
+
+### What was built
+
+- An open-source Google Workspace add-on, published on the Workspace Marketplace, that hashes each form response with SHA-256.
+- A Next.js verification app that anchors each hash on the Cardano blockchain and lets anyone re-hash a response and check it against the on-chain record.
+- Two years of maintenance as lead developer, from March 2024 to February 2026.
+
+### Key decisions
+
+#### Store only the hash
+
+Instead of: Storing the responses themselves, on-chain or on a server.
+
+A SHA-256 hash identifies the data without revealing it, and any change to a response breaks the match. The responses stay in the researcher's Google account under their own access controls; the chain holds only the proof.
+
+#### A Workspace add-on, not a separate service
+
+Instead of: Cloud Functions that each researcher configures.
+
+Apps Script is Google Workspace's own extension mechanism: it reads Forms and Sheets directly and installs from the Marketplace in one click. For researchers who aren't developers, that matters more than Apps Script's runtime limits.
+
+### Results
+
+Published on the Google Workspace Marketplace and maintained as open source for two years, with a privacy guarantee that comes from the design: the data never leaves Google.
+
+## Building Production AI Agent Workflows with LangGraph.js: Lessons from the Field
+
+2026-07-10 · AI, LangGraph, Node.js, Architecture
+
+Building an AI agent that works in a demo is easy. Building one that works reliably in production, handling edge cases, recovering from failures, maintaining conversation state across sessions, and giving useful responses under conditions you didn't anticipate, is not. This is a post about lessons from building production LangGraph.js agent workflows across two different systems: a cooperative finance platform (Sociale) and a WhatsApp-native farm operations platform (MavunoStudio).
+
+### Why You Need a Framework
+
+The first instinct when integrating LLMs is to call the API directly. For simple use cases, a single prompt-response, a fixed template with variable substitution, document summarisation, this is the right call. You do not need an agent framework to classify support tickets or generate product descriptions.
+
+The friction starts when your agent needs to:
+
+- Call tools and branch based on results
+- Maintain state across multiple turns of a conversation
+- Handle parallel sub-tasks that need to be re-integrated
+- Retry failed steps without rerunning the whole pipeline
+- Resume a suspended workflow from the last stable checkpoint
+
+Raw API calls give you none of this. You end up building it yourself, a custom state machine, a tool dispatcher, a retry mechanism, and building it worse than a framework purpose-built for this.
+
+LangGraph models agent logic as a directed state graph. Each node is a function that processes state and returns an update. Edges can be conditional, routing to different nodes based on current state. The state is explicit and typed. The graph can be visualised, debugged, and streamed. This is the mental model that matches how multi-step agent workflows actually work.
+
+### State Is the Hard Part
+
+The single biggest mistake in early LangGraph implementations is treating state as just message history. State is everything the agent needs to make decisions, and that almost always extends beyond chat messages.
+
+In the Sociale admin reporting agent, the state tracks:
+
+- The reporting period and scope the administrator requested
+- Which data sources have been queried and what they returned
+- Intermediate aggregations computed so far
+- The current draft of each report section
+- Which sections still need generation
+
+If you model this as just messages, every node has to re-parse the conversation to understand where it is. If you model it as structured state, every node receives exactly what it needs and produces exactly what the next node expects. The compiler catches state shape mismatches before they reach production.
+
+```typescript
+interface ReportState {
+  period: { start: Date; end: Date };
+  tenantId: string;
+  queriedSources: string[];
+  aggregations: Record<string, unknown>;
+  draftSections: Record<string, string>;
+  status: 'gathering' | 'drafting' | 'reviewing' | 'complete';
+}
+```
+
+Define your state type before writing any nodes. Everything else follows from it.
+
+### Tool Call Reliability
+
+LLMs call tools imperfectly. They pass the wrong argument types, omit required fields, or reference tools that do not exist in the current context. Production agents need to handle this without crashing.
+
+Two patterns that work:
+
+**Schema validation at the boundary.** Every tool call goes through a validation layer before execution. If the arguments do not match the expected schema, return a structured error that the model can reason about and retry. Zod works well here, the schema is both runtime validation and self-documenting specification.
+
+**Retry with error context.** When a tool call fails, do not propagate the error directly to the user. Return it to the agent with the original call and the specific failure reason. Most models will self-correct on the retry given precise failure information. Set a retry limit, three is usually enough, and degrade gracefully after that.
+
+In practice, the majority of tool call failures are argument shape problems that the model corrects on first retry when the error message is specific enough. "Expected `quantity_kg` to be a number, received string '50kg'" fixes itself. "Tool call failed" does not.
+
+### Streaming and User Feedback
+
+Users interacting with an agent via WhatsApp or a dashboard do not want to wait fifteen seconds for a complete response. LangGraph supports streaming at the node level, partial outputs can be sent as they are generated.
+
+For WhatsApp (MavunoStudio), this means sending interim status messages while agents are working: "Checking current tomato prices in Kiambu county..." while the market intelligence agent runs. The same latency feels acceptable when the user receives progress updates versus silence.
+
+For dashboard interfaces (Sociale), streaming the report draft section by section lets administrators start reviewing early sections while later ones are still generating. The perceived response time is the time to the first section, not the time to the complete report.
+
+### Checkpointing for Durability
+
+Long-running workflows, anything spanning multiple API calls over thirty or more seconds, should be checkpointed. LangGraph's persistence layer saves the agent state after each node, resumable from any checkpoint if the workflow fails or is interrupted.
+
+This matters more than it sounds. In a financial context, if a report generation agent fails halfway through because of an upstream timeout, you do not want to restart from scratch. You want to resume from the last successful node. Checkpointing also enables human-in-the-loop workflows: the agent pauses after a sensitive step and waits for human approval before continuing.
+
+For MavunoStudio, checkpointing is what makes multi-session WhatsApp conversations work. When a farmer sends a follow-up message six hours after the previous one, the agent resumes with the full context of the earlier exchange. From the farmer's perspective, the conversation is continuous.
+
+### Intent Routing
+
+Not every message needs the same agent. "How are tomato prices in Kiambu today?" needs the market intelligence agent. "Find me a buyer for 200kg of french beans" needs the buyer engagement agent. "I need to pay Kamau for last week's delivery" needs the payments agent.
+
+The router, the entry point of the LangGraph graph, classifies intent and directs to the right sub-graph. The critical design decision: the router should be fast and cheap. It runs on every incoming message. A lightweight model with a structured few-shot prompt is preferable to the same model used for the actual agent work. In MavunoStudio, GPT-4o-mini with a five-example few-shot prompt handles intent classification reliably at a fraction of the cost of the full model.
+
+### Fallback and Human Escalation
+
+Every production agent needs a degradation path. When an agent cannot complete a task, tool failure, ambiguous input, safety filter, repeated retry exhaustion, there needs to be graceful fallback:
+
+1. First: the agent asks for clarification in plain language
+2. Second: the system acknowledges the request and flags it for human review
+3. Third: the system provides a static useful response and logs the failure with full context
+
+Human escalation is real infrastructure, not a feature for later. If a message is flagged for human review, there needs to be an interface where a human can see it, respond on behalf of the system, and mark it resolved. In MavunoStudio, this is a queue in the operator dashboard. Escalation rate is a product health metric, if it trends upward, something upstream broke.
+
+### When Not to Use Agents
+
+Not every LLM interaction needs LangGraph. If you are doing a single classification, generating a fixed-format output, or answering a question with RAG over a static corpus, the overhead of a state graph adds complexity without benefit.
+
+The heuristic: use agents when the workflow has meaningful branching, when state needs to persist across steps, or when tools are involved. Use direct API calls when you have a single input-to-output flow with no branching and no state.
+
+The most common mistake is over-engineering with agents when a well-crafted prompt and a deterministic wrapper would have solved the problem in fifty lines.
+
+## AI Credit Scoring Without the Black Box: Explainable Loan Risk for Cooperative Finance
+
+2026-06-10 · AI, Fintech, Machine Learning, Architecture
+
+The standard pitch for AI in credit scoring is: train a model on historical data, feed it applicant information, get a probability of default. This works in contexts with abundant credit history data, regulatory frameworks for algorithmic lending, and borrowers sophisticated enough to challenge decisions. It does not work for cooperative finance in sub-Saharan Africa, and the reasons are instructive for anyone building AI-powered financial products where conventional data assumptions break down.
+
+### The Thin-File Problem
+
+Most SACCO and chama members have limited or zero formal credit history. They have not taken bank loans, do not have credit cards, and do not appear in credit bureau databases. A model trained on bureau data gives them a default score that is effectively noise, not because they are bad credit risks, but because the signal the model expects is absent.
+
+The naive response is to train on the cooperative's own historical loan performance data. But cooperatives running on spreadsheets and WhatsApp groups do not have clean historical loan performance data. The first batch of loans you issue cannot be scored by a model trained on loans you have not yet issued.
+
+This is not a problem unique to African cooperatives. It is a version of the cold start problem that appears wherever credit is being extended to people outside the formal financial system, gig workers, immigrants, first-time borrowers, small agricultural producers. The solution in each case is the same: identify what signals actually predict repayment in this specific context and build features around those signals, rather than importing a feature set designed for a different population.
+
+### What Predicts Repayment in Cooperative Finance
+
+Cooperative finance has its own signal layer, distinct from formal credit bureau data:
+
+**Contribution consistency.** A member who contributes on time every month for two years is a meaningfully different risk profile than one who contributes sporadically. This is a direct behavioural signal, not a proxy.
+
+**Contribution trajectory.** Increasing contributions over time signal improving financial capacity. Declining contributions, especially in the 3–6 months before a loan application, signal financial stress.
+
+**Loan-to-savings ratio.** The ratio of the requested loan to the member's accumulated savings is a strong predictor. Borrowers requesting amounts close to their savings have demonstrated long-term commitment to the institution and have skin in the game.
+
+**Tenure and engagement.** How long has the member been active? Tenure is a proxy for relationship quality and demonstrated commitment to the cooperative model.
+
+**Purpose specificity.** "I need KES 50,000 to purchase inventory for my shop before the December trading season" is a different risk profile than "I need money." Specific, seasonal, asset-backed purposes can be verified and have clear repayment timelines.
+
+**Group reputation in joint-liability models.** For chamas with joint liability, the group's collective repayment history is a signal for individual member risk. Members of high-performing groups benefit from the group's track record.
+
+None of these features exist in traditional credit bureau data. All of them exist in a well-modelled cooperative finance system.
+
+### The Architecture: Domain Features → Scoring Model → LLM Explanation
+
+The Sociale credit scoring system works in three layers:
+
+**Layer 1, Feature extraction.** Structured queries against the PostgreSQL database compute the features above for each member: rolling 12-month contribution consistency score, trajectory (linear regression over contribution amounts), current loan-to-savings ratio, tenure in days, and purpose category. Purpose category is extracted via an LLM classification call on the free-text loan application: "inventory purchase", "medical emergency", "school fees", "asset acquisition", and so on. This is the only LLM call in the feature extraction layer.
+
+**Layer 2, Scoring model.** A gradient boosting model trained on cooperative finance domain features. Not a neural network, deliberately. Gradient boosting models produce feature importances that are directly interpretable: "this score is primarily driven by below-average contribution consistency over the last six months and a high loan-to-savings ratio." Loan committees can verify this reasoning. They can override it with justification. They can explain the rejection to the member. Black-box models optimised purely for accuracy are not acceptable in this context.
+
+**Layer 3, LLM narrative.** The structured score output, feature values, score, band, and primary drivers, is passed to an LLM that generates a human-readable explanation of the recommendation. Not a decision; an explanation. What is driving the score, what would improve it, and what questions the committee should consider. The model is translating structured data into language the committee can work with.
+
+The LLM is not making a credit decision at any layer. It classifies purpose in layer one and generates an explanation in layer three. The actual risk assessment is the gradient boosting model, with interpretable features the committee can inspect.
+
+### Why Explainability Is Non-Negotiable
+
+In cooperative finance, the loan committee is not a rubber stamp. It has fiduciary responsibility to members and must defend its decisions. An AI system that says "approved with 78% confidence" and offers nothing further will not be trusted, and in a member-governed cooperative, should not be trusted.
+
+The interpretable scoring layer means that when a member challenges a rejection, the committee can say: "Your contribution consistency score over the last year was 54%, below our threshold, which was the primary factor. If you maintain consistent contributions for the next six months, you would qualify for this loan amount." That is not a black box. That is a financial service that respects its members.
+
+It also means the committee can catch model errors. If a long-standing member with 95% consistency has a two-month dip because of a documented family emergency, the committee can see the dip, understand the context, and exercise judgment. The model informs the decision; humans make it.
+
+### Production Considerations
+
+**Feature drift is the primary reliability risk.** If the pipeline computing features has a bug, an off-by-one in a date range, a null-handling error in contribution aggregation, scores will be wrong in silent ways. Every computed feature should have sanity bounds. A contribution consistency score above 1.0 or below 0.0 is a bug signal, not a valid score. Alerting on bound violations catches upstream data problems before they affect decisions.
+
+**Cold start requires rule-based fallback.** New members have no history. For accounts younger than 90 days, the system uses rule-based scoring: maximum loan amount capped as a multiple of total contributions to date, purpose verification required, maximum tenure waiver for founding members. The gradient boosting model only activates once there is enough history to make its features meaningful.
+
+**Full audit trail.** Every credit assessment, feature values at the time of assessment, model score, score band, LLM explanation text, committee decision, and any override justification, is written to an append-only log table tied to the loan record. This is not optional. It is the paper trail that makes the system auditable, disputable, and improvable over time.
+
+**Model versioning.** When the model is retrained on newer data, the previous version's assessments remain interpretable because the feature definitions have not changed. The score for a loan issued under model v1 can still be explained using the same feature vocabulary as a loan issued under model v3.
+
+## WhatsApp as a Production API Surface: Building AI-Native Apps for Low-Bandwidth Markets
+
+2026-05-14 · AI, WhatsApp, Architecture, Mobile
+
+The assumption baked into most product thinking is that the user interface is a screen, a web app, a mobile app, a dashboard with charts. In much of sub-Saharan Africa, that assumption breaks down. The interface that reaches the most people, with the lowest friction, with the highest daily engagement, is WhatsApp.
+
+This is not a novel observation. What is less explored is what it means architecturally to build AI-native products with WhatsApp as the primary surface, not a notification channel, not a support escalation path, but the actual product interface where users do their real work.
+
+### Why WhatsApp Works Where Apps Do Not
+
+Mobile apps require installation, account creation, and onboarding. For users who have never downloaded an app from an app store, or who manage data usage carefully, each of these steps is a real barrier. WhatsApp is already installed, already trusted, and already habitual, the same app people use to coordinate with family, settle debts, and share market news.
+
+The interaction model also matches natural behaviour. Farmers already share voice notes, photos of produce, and price updates with each other over WhatsApp. A system that receives farm data the way a person receives it, "harvested 50kg tomatoes today, Wakulima Market is paying 80 per kilo", asks nothing new of the user. The AI layer is invisible. The operational intelligence it produces is not.
+
+For MavunoStudio, the entire user experience for farmers is WhatsApp. There is no mobile app to install, no website to navigate, no account to create. A farmer sends messages the way they would send them to a knowledgeable contact. The system handles the rest.
+
+### Parsing Natural Language into Structured Data
+
+The first technical challenge is extracting structured data from unstructured natural language. "Harvested 50kg tomatoes today, Wakulima is paying 80 per kilo" needs to become a validated record before it can be stored or acted on.
+
+```typescript
+interface HarvestRecord {
+  event_type: 'harvest';
+  produce: string;
+  quantity_kg: number;
+  market?: string;
+  price_per_kg?: number;
+  currency: string;
+  date: string; // ISO 8601
+}
+```
+
+This is an LLM extraction task, and it works reliably when given a strict JSON schema and clear handling instructions for ambiguity. The specific details that matter in production:
+
+**Define the schema first.** The target structure should be a Zod schema (TypeScript) or Pydantic model (Python) that serves as both the extraction specification and the runtime validation layer. The model needs to know exactly what it is producing.
+
+**Handle ambiguity explicitly rather than silently.** "I sold 50 kilos", sold to whom, at what price? The extraction prompt should either request clarification or flag the record as incomplete for human review. Silent defaults are data quality debt that compounds. A crop entry with a null price because the model defaulted quietly is worse than no entry at all.
+
+**Validate before storing.** LLM output is not always valid structured data. A parse-validate-store pipeline with explicit error handling for extraction failures is not optional. The failure path should return a friendly clarification request, not a 500 error.
+
+### Multi-Turn Conversation State
+
+WhatsApp conversations are ongoing. A farmer does not send one message and disappear, they have a continuous relationship with the system across days, weeks, and months. Managing state across sessions is the core infrastructure challenge.
+
+Each WhatsApp number maps to a user. Each user has an active conversation context, what was the last intent, what confirmations are pending, what queries are open. When a message arrives, it is routed against that context: is this a new query, a continuation of a previous one, or a response to something the system asked?
+
+LangGraph's checkpointing layer handles this at the agent level. The agent state is persisted after each node and rehydrated when a new message arrives for the same session. A session boundary (no message for a configurable period) resets the context. The state object explicitly tracks conversation phase, pending confirmations, and open sub-tasks, not just the message history.
+
+The alternative, storing conversation context in a custom database table and threading it manually through API calls, works until it does not. Session edge cases (concurrent messages, network retries, duplicate webhook delivery) are where it breaks. LangGraph handles these at the framework level.
+
+### Agent Routing
+
+Not every message needs the same agent. The entry point of the LangGraph graph is a router node that classifies intent and directs to the appropriate sub-graph:
+
+- Market price queries → market intelligence agent
+- Buyer matching or outreach → buyer engagement agent  
+- Farm tracking updates → farm intelligence agent
+- Payment requests → payments agent
+- General questions → general assistance agent
+
+The router runs on every incoming message and should be fast and cheap. A lightweight model with a structured few-shot prompt works well, the classification task is simple and the examples are finite. Using the same model for routing as for the actual agent work is costly and unnecessary. In practice, GPT-4o-mini with five representative examples handles the classification reliably at a fraction of the cost of GPT-4o.
+
+The router also handles the ambiguous case: if a message spans multiple intents ("I harvested 50kg of beans and I need a buyer"), it can either route to the most likely primary intent and note the secondary one in state, or split into parallel sub-graphs if the intents are independent.
+
+### What Operators See
+
+The WhatsApp interface is invisible to operators and buyers. They interact through a React dashboard that shows the same data the agents work with: farm inventory levels, price data, buyer-farm relationships, pending orders, and the human escalation queue.
+
+The escalation queue is where messages the agents could not handle surface for human review. An operator can read the context, respond on behalf of the system, and mark the escalation resolved. Escalation rate is a product health metric. If it trends upward, something in the agent layer broke or the input distribution shifted in a way the agents were not trained for.
+
+### Fallback Handling
+
+Every production system needs a degradation path. The fallback hierarchy for MavunoStudio:
+
+1. **Agent-level retry with clarification**: the agent asks for the missing information in plain language before giving up
+2. **Acknowledged-but-pending**: the system confirms receipt and flags for human review with an estimated response time
+3. **Static helpful response**: the system provides the most useful static response it can and logs the full context for analysis
+
+The third tier exists for cases where something breaks unexpectedly, a tool call that returns malformed data, a model that returns a refusal for an innocuous agricultural query, an API timeout during a payment flow. Users should never see an unhandled error. They should always receive a response that tells them what happened and what to do next.
+
+### The Property That Makes This Work
+
+A WhatsApp-native AI product inverts the traditional onboarding funnel. Users do not need to understand the system before using it, they just message. The product meets the user where they are, in the interface they already use, in the language they are already comfortable with. The cognitive load is on the system, not the user.
+
+For smallholder farmers tracking harvests and market prices, the interaction surface is indistinguishable from messaging a knowledgeable contact. The AI layer is invisible. The operational intelligence, market price alerts, buyer connections, farm performance tracking, payment settlement, is what matters.
+
+## Pre-Rotation: How KERI Commits to Future Keys Before You Need Them
+
+2026-01-15 · KERI, Identity, Cryptography, SSI
+
+Most key rotation schemes share a subtle vulnerability. When you rotate a compromised key, you use the compromised key to authorise the rotation, signing a statement that says "from now on, trust this new key instead." If an attacker has your current private key, they can issue that same statement, rotating your identity to a key they control. The window between compromise and detection is the attack surface, and the rotation mechanism itself becomes the exploit vector.
+
+KERI's pre-rotation closes this window through a cryptographic commitment made before any compromise has occurred.
+
+### The Commitment Mechanism
+
+When you create a KERI identity, or perform any rotation, you do two things simultaneously. You establish the current authoritative key set that will sign events from this moment. And you include a cryptographic commitment to your *next* key set: the digest of the next set of public keys.
+
+The next keys themselves remain secret. They've been generated, but they haven't been published, transmitted, or used for any operation. No one, not your witnesses, not your verifiers, not an attacker observing the network, knows what those keys are. The only thing on the public record is their hash.
+
+When you eventually rotate, you publish a rotation event that reveals the actual next key set and simultaneously commits to the *next-next* key set. Every verifier applies two checks: that the rotation event is signed by the current authoritative keys, and that the revealed keys hash to the digest committed in the previous event. Both conditions must hold. If either fails, the event is rejected by every compliant verifier.
+
+The chain of commitments is continuous. Every state of the identity includes a commitment to its successor. There is never a moment where the identity exists without a pre-committed next state.
+
+### Why This Changes the Attack
+
+Consider an attacker who compromises your current private key. In a standard rotation scheme, they can sign a valid rotation event transferring control to a key they control. Your identity is captured.
+
+With pre-rotation, they cannot. They have your current key, which is sufficient to sign interaction events, but any rotation event they produce will fail the commitment check. They can't produce keys that hash to the digest committed in the previous event, because that digest was computed from keys they've never seen. The valid rotation is the one that reveals the pre-committed keys, and only the legitimate controller holds those.
+
+Key compromise no longer immediately implies identity capture. The attacker can sign interaction events with the compromised key, which is serious and may need to be addressed. But they cannot transfer control of the identity to themselves. The controller's ability to recover is preserved as long as the pre-rotation keys are intact, and they should be, because they've never been exposed to a networked system.
+
+### Hot Keys and Cold Keys
+
+Pre-rotation creates a natural operational separation. The current authoritative keys are hot, online, accessible, actively used to sign events. The pre-rotation keys are cold, generated, secured, and never exposed until the moment of rotation.
+
+This separation is not a recommended practice layered on top of the protocol. It is what the protocol mechanically enforces. You cannot rotate without revealing the pre-rotation keys, which means they only ever touch a live system for one event, the rotation that consumes them and simultaneously establishes new commitments. After rotating, you generate the next pre-rotation key set, commit to its digest in the rotation event, and move those keys back to cold storage.
+
+The pattern mirrors hardware security module practices and the cold/hot wallet discipline familiar in production cryptographic infrastructure. KERI formalises it at the protocol level rather than leaving it as operational guidance that teams may or may not follow. The protocol makes the secure practice the only practice.
+
+### Forward Security Without a Trusted Third Party
+
+What makes pre-rotation elegant is that it achieves forward security, the property that compromise of current keys does not grant the attacker authority over future states, without requiring any external infrastructure to enforce it. No timestamp authority. No certificate revocation list. No trusted intermediary.
+
+The constraint is self-enforcing through the commitment chain in the key event log. A verifier checking a rotation event doesn't need to consult anything external to determine whether the rotation is valid, the commitment digest from the previous event is right there in the log, and the revealed keys either match it or they don't. The verification is local, deterministic, and independent of any external service's availability.
+
+This is consistent with KERI's broader design philosophy: cryptographic structure should provide the guarantees that institutions and intermediaries typically provide. Pre-rotation isn't a feature for security-conscious users. It's the only way rotation works in KERI. The protocol doesn't offer an insecure alternative.
+
+## Cryptographic Key Lifecycle: How KERI Handles Rotation, Recovery, and Delegation
+
+2025-12-10 · KERI, Identity, Cryptography, SSI
+
+Every cryptographic identity has a lifecycle problem. Keys get compromised. Devices get lost. Employees leave organisations. Relationships between entities change. The question for any identity infrastructure is not whether it will need to handle key changes, it will, but whether it was designed with that expectation from the start, or whether key management is an edge case bolted on after the core system was built.
+
+Most identity systems treat key management as an afterthought. The result is infrastructure that calcifies: keys that were supposed to be temporary become permanent because rotation breaks downstream dependencies, recovery mechanisms that were added later don't integrate cleanly with the trust model, and delegation gets approximated with shared secrets or privileged accounts rather than cryptographic authorisation chains.
+
+KERI treats key lifecycle as a first-class design concern. Rotation, recovery, and delegation are not extensions to the core protocol, they are what the protocol was built to do.
+
+### Rotation
+
+Key rotation in KERI is not a destructive update to a mutable record. It's an event appended to the key event log, a signed statement from the currently authoritative keys transferring control to a new key set. Verifiers who hold the KEL can trace an unbroken authorisation chain from the identity's inception through every subsequent rotation to the current state. There is no ambiguity about which keys are currently authoritative, and no moment in the rotation process where authority is unclear.
+
+The log structure means rotation is fully auditable. You can see exactly when each rotation occurred, what keys were involved, and that each transition was properly authorised by the keys that held authority at the time. This audit trail is cryptographically bound to the log's structure, revising history would require invalidating the hash chain and the signatures on every subsequent event.
+
+Rotation also provides forward security at the identity level. Once a key is rotated out, it can no longer authorise new events. Compromise of a historical key doesn't affect current authority, an attacker who recovers an old private key gains no ability to issue new events or perform further rotations. The authority timeline is one-directional: you can trace it forward, but you cannot alter it retroactively.
+
+### Recovery
+
+Recovery addresses the harder problem: what happens when the keys that should authorise a rotation are themselves compromised or unavailable?
+
+In KERI, recovery is not a separate mechanism, it is pre-rotation. At every rotation (and at inception), the controller commits to the next key set by publishing its hash. The actual keys remain secret until the next rotation event reveals them. If the current operational keys are compromised, the attacker cannot forge a valid rotation because the pre-rotation commitment was established before the compromise, and the pre-committed keys are ones the attacker doesn't hold.
+
+This is covered in depth in a [separate post on pre-rotation](/writing/keri-pre-rotation), but the key point for lifecycle management is this: KERI doesn't treat recovery as an emergency procedure. It treats it as a property that's continuously maintained. Every valid state of the identity includes a cryptographic commitment to the next state. The ability to recover is always present, not something you set up after an incident.
+
+The operational implication is that recovery keys, the pre-committed next keys, should be generated and stored with recovery-grade security from the beginning. Offline storage, hardware security modules, geographic distribution, multi-party custody. The protocol doesn't mandate any specific approach, but it creates the right structural incentive: the next keys matter, and they should be protected proportionally.
+
+### Delegation
+
+Delegation allows one KERI identity to authorise another identity to act on its behalf. The delegating identity signs a delegation event; the delegate's inception event references that authorisation. The relationship is recorded in both parties' key event logs and verifiable by any third party who holds them.
+
+This is relevant for organisational contexts where a legal entity needs to delegate signing authority to individuals or systems. A corporation might maintain a root identity and delegate to identities representing specific departments, employees, or automated systems. Each delegation is explicit, auditable, and scoped, the delegate's authority is derived from and bounded by the delegation event.
+
+Delegation in KERI is cooperative: the delegator must explicitly approve the delegate's inception and can revoke it later. This is a stronger model than simply issuing a credential, it creates a verifiable chain of authority that any verifier can trace. If a delegation is revoked, any verifier checking credentials issued by the delegated identity will trace back to the delegator and see that the delegation no longer holds.
+
+When an employee leaves or a system is decommissioned, the revocation is an event on the delegating identity's KEL. There is no need to track down and invalidate individual credentials. The chain of authority breaks at the delegation event, and everything downstream is affected.
+
+### Lifecycle as Architecture
+
+The reason KERI handles these concerns more coherently than most identity systems is that they were design inputs, not additions. The key event log structure was designed to support rotation from the beginning. Pre-rotation, the mechanism that protects against key compromise during rotation, was in the original design. Delegation was considered before the data model was finalised.
+
+The consequence is an identity infrastructure where the difficult operational realities of cryptographic key management are governed by the same verifiable, auditable mechanisms as the identity itself. Key changes don't require out-of-band trust or administrative intervention. They require the right keys and the right event structure. That's a meaningful difference when you're building systems that need to remain trustworthy across years of personnel changes, infrastructure migrations, and evolving threat models.
+
+## KERI: Decentralised Identity Without the Blockchain Dependency
+
+2025-11-20 · KERI, Identity, SSI, Cryptography
+
+The trust problem in digital identity has always been the same question: how does a verifier know that the entity presenting a credential is actually who they claim to be? For decades, the answer was a central authority, a certificate authority, an identity provider, a government registry. Decentralised identity systems tried to fix this by replacing the central authority with a blockchain. But in doing so, they moved the dependency rather than eliminating it.
+
+KERI (Key Event Receipt Infrastructure) asks a more precise question: what is the minimum infrastructure required to establish cryptographic trust in an identifier? The answer it arrives at is just the keys themselves.
+
+### The Identifier as a Commitment
+
+In most DID methods, an identifier is a pointer. It resolves by querying a ledger or registry. The meaning of that identifier, what keys control it, what it represents, is stored externally and retrieved at verification time. This creates a hard availability dependency: if the ledger is congested, forked, or its resolution infrastructure changes, verification fails or the result changes.
+
+A KERI AID (Autonomic Identifier) works differently. For transferable identifiers, the kind used in production systems where key rotation is expected, the AID is derived from the digest of the inception event itself. That inception event contains the initial key set, the signing thresholds, the next-key commitments, and the witness configuration. The identifier doesn't point to anything external, it *is* a cryptographic commitment to the initial state of the identity, and the key event log that follows is a verifiable chain of transitions from that initial state.
+
+Verifying that a given entity controls an AID requires two things: a valid key event log that starts with the inception event corresponding to the AID, and a signature from the keys that the log establishes as currently authoritative. No external query. No ledger state to fetch. The identifier's meaning is intrinsic, not delegated.
+
+### Key Event Logs and Self-Certification
+
+The key event log (KEL) is the core data structure. It's an append-only sequence of signed events: inception (establishing the identity), rotation (transferring control to new keys), and interaction (anchoring external data without changing keys). Each event is signed by the currently authoritative keys, and each includes a digest of the previous event, forming a hash-chained, tamper-evident sequence.
+
+This is what KERI means by self-certifying: the log is its own proof. You don't need to trust a registry or a consensus mechanism to verify that a given KEL is internally consistent. The cryptographic structure of the log, signatures, digests, pre-rotation commitments, is sufficient. Any party with the log can verify it independently and arrive at the same conclusion about which keys are authoritative.
+
+### Witnesses and Availability
+
+Self-certification solves the trust problem but introduces an availability problem. Without a ledger providing a canonical view of current state, what prevents a compromised controller from presenting different versions of their KEL to different verifiers, a duplicity attack?
+
+KERI's answer is witnesses: a set of independent nodes designated at inception that receipt key events. A witness receipt is a signed acknowledgment that the witness has seen and stored a specific event. When a controller publishes a new event, they collect receipts from their designated witnesses. A sufficient threshold of receipts, configured per-identifier in the inception event, must be present for verifiers to accept the event.
+
+Witnesses don't hold keys and don't validate identity. They provide consistency guarantees: if a controller tries to present two conflicting versions of their KEL, the receipts won't match, at least one witness would have to be compromised or colluding. The threshold is a tunable parameter: a personal identifier might use three witnesses, while an enterprise identity might require ten with a higher threshold.
+
+The witness network is configurable per-identifier. The trust assumptions are explicit, visible in the inception event, and auditable. There is no hidden dependency on a shared validator set whose governance might change out from under you.
+
+### Discovery Through OOBIs
+
+A remaining practical question: how does a verifier find a controller's KEL in the first place? KERI addresses this with OOBIs, Out-of-Band Introductions. An OOBI is a URL that points to a service endpoint (typically a witness or a watcher) that can provide the KEL for a given identifier.
+
+The OOBI itself is not trusted. It's a discovery hint, not an assertion. Once the verifier retrieves the KEL through the OOBI endpoint, they verify the log's cryptographic structure independently. An OOBI from an untrusted source is fine, the worst it can do is point you to a valid KEL you didn't know about, or point you to an invalid one that fails verification.
+
+This separation between discovery (OOBIs) and trust (the KEL's cryptographic structure) is a deliberate design choice. Discovery can be opportunistic, social, even insecure. Trust is always derived from the keys.
+
+### Ambient Verifiability
+
+The practical consequence of KERI's design is what its architects call ambient verifiability. Credentials issued under KERI, ACDCs, Authentic Chained Data Containers, can be verified by anyone who possesses the issuer's KEL, regardless of whether any particular infrastructure is online at the time of verification.
+
+This is a different class of guarantee than what blockchain-anchored identity provides. A blockchain DID's validity is contingent on the continued availability and stability of a specific chain. A KERI-based credential's validity depends only on the issuer's key event log and the cryptographic structure of the credential itself. KERI can optionally anchor events to a ledger for additional timestamping assurance, but it never requires it, the trust model holds without any external anchor.
+
+For regulated industries, cross-border identity, and long-lived credentials, contexts where a document might need to be verified years or decades after issuance, this property is not a theoretical nicety. It is the difference between infrastructure that degrades predictably and infrastructure that breaks silently when a dependency changes.
+
+### Chain-Agnosticism as a Consequence
+
+KERI's chain-agnosticism isn't a marketing claim, it's a structural property. The identity layer makes no assumptions about what other infrastructure exists. It doesn't matter whether your application runs on Cardano, Ethereum, a private ledger, or no blockchain at all. KERI credentials issued on one stack are verifiable in any context that has the issuer's KEL.
+
+This is the design space that becomes available when you strip identity back to its cryptographic essentials and refuse to let it inherit the governance constraints of any particular platform.
+
+## Why eUTxO Makes Smart Contracts Easier to Reason About
+
+2025-10-08 · Cardano, eUTxO, Smart Contracts, Formal Verification
+
+The account model makes smart contract correctness difficult to reason about, not because developers are careless, but because the execution environment was designed for flexibility, not auditability. A smart contract in the account model is a persistent object with mutable state. Understanding what it will do requires knowing its current state, all the states it might transition through, and how concurrent transactions might interleave. The state space grows combinatorially with contract complexity, which is why smart contract audits are expensive and still miss things.
+
+eUTxO doesn't eliminate programmer error. But it changes the shape of the problem in a way that makes certain classes of mistakes structurally impossible and makes verification tractable rather than merely aspirational.
+
+### Two Mental Models for Execution
+
+In the account model, a contract call is a state mutation. When a transaction invokes a function, the contract's storage changes. If another transaction arrives before yours is finalised, it might change the state your transaction will observe. The contract's behaviour depends on global state that you don't fully control at the time you construct your transaction.
+
+In eUTxO, there is no contract state in this sense. There are UTxOs: discrete, immutable outputs locked at script addresses, each carrying a value and an optional datum. A smart contract is a validator, a pure function that decides whether a specific UTxO can be spent by a specific transaction. The validator runs once, at spend time. It either approves or rejects. The UTxO is not modified; it is consumed, and the transaction produces new outputs.
+
+The validator receives three inputs: the datum attached to the UTxO being spent, the redeemer provided by the spending transaction, and the full transaction context (all inputs, outputs, signatures, and validity interval). Its output is boolean. That is the complete interface.
+
+### Determinism as a Security Property
+
+Because a validator is a pure function with known inputs, its behaviour is deterministic. Given the same UTxO and the same transaction, it will always produce the same result. This means you can evaluate the validator off-chain, against the exact inputs it will see on-chain, and get a guaranteed preview of the outcome. There is no state to query, no race condition that might change the answer between your simulation and the chain's execution.
+
+This property has direct implications for formal verification. When you reason about a validator, you are reasoning about a function, not a state machine. You define a specification, what the function should return for each class of input, and verify the implementation against it. The scope of the proof is the function itself plus the set of transaction shapes it might encounter. That scope is explicit and enumerable.
+
+Formal verification of account-model contracts requires reasoning about all possible transition sequences of a state machine, including reentrancy paths and cross-contract interactions. Formal verification of a validator requires reasoning about a function over a structured input. Both are hard. But the latter is structurally more bounded, and the tools for verifying pure functions are more mature than the tools for verifying stateful concurrent systems.
+
+### What Local Reasoning Enables
+
+When auditing an account-model contract, you generally need to trace every possible call sequence to gain confidence about invariants. A reentrancy vulnerability, for example, arises from the interaction between state mutations and external calls that can re-enter the contract mid-execution. You can't reason about a single function in isolation, you have to reason about the system.
+
+When auditing a validator, the unit of analysis is the validator function and the set of valid transaction structures. There is no reentrancy, a validator executes once per input and cannot be re-entered. There is no mutable global state that might change between the time you construct a transaction and the time it executes on-chain. The analysis is local to the validator and its inputs.
+
+This doesn't mean eUTxO validators are trivially safe. The primary attack surface is transaction structure: constructing a transaction that satisfies the validator's formal checks but violates its intended invariants. The double-satisfaction vulnerability is a well-known example, if two script inputs in the same transaction both check for the presence of a specific output, a single output can satisfy both checks simultaneously. The validator for each input sees the full transaction context, including the other inputs. Reasoning about what a validator allows means reasoning about the full space of transactions that could include that input, not just the "happy path" transaction you designed.
+
+These are real design challenges. But they are challenges of specification, ensuring the validator checks everything it needs to, rather than challenges of execution environment unpredictability. That is a meaningful distinction when you're trying to build confidence in contract correctness.
+
+### The Tradeoff: Expressiveness
+
+The constraints that make eUTxO contracts more auditable also make certain patterns harder to express. Global state, an order book, a vote counter, a shared liquidity pool, must be modelled explicitly through UTxO design patterns. Protocols that require coordination across multiple participants need careful thought about concurrency and UTxO contention: two transactions cannot spend the same UTxO, so high-throughput access to shared state requires architectural solutions that have no equivalent in the account model.
+
+The model rewards careful upfront thinking about data representation. It penalises the "iterate quickly and see what happens" approach that works in more forgiving environments. For production financial contracts, this is arguably the correct incentive structure, the environment that forces careful design before deployment is the one you want when the stakes are high.
+
+The correctness guarantee is only as good as the validator's specification. eUTxO makes it easier to verify that an implementation matches a specification; it doesn't write the specification for you. The discipline of stating clearly what a contract is supposed to do, and then proving that it does exactly that and nothing more, is still the hard part.
+
+## Multi-Tenant SaaS with PostgreSQL Row-Level Security
+
+2025-09-12 · PostgreSQL, Architecture, SaaS, Backend
+
+Multi-tenant SaaS has a deceptively simple data isolation requirement: one customer must never see another customer's data. It sounds like a basic constraint. In practice, it is the kind of requirement that gets violated quietly, not through malice, but through a missing filter clause, an abstraction that forgot to thread tenant context through, or a new query written by someone who didn't know the convention.
+
+Application-layer isolation works until it doesn't. The failure mode is silent, the blast radius is a data leak, and the usual response is a post-incident review that concludes someone should have been more careful. PostgreSQL's Row-Level Security offers a different approach: move the isolation boundary into the database, where it operates below the application and cannot be bypassed by any query the application sends.
+
+### What Row-Level Security Actually Does
+
+RLS lets you attach policy expressions to a table. When enabled, PostgreSQL rewrites every query against that table to include the policy predicate, injected at the query planning stage, before execution. This applies regardless of how the query reaches the database: through your ORM, through a raw query, through a background job, through a new engineer's first PR. The application never receives rows it isn't entitled to see.
+
+PostgreSQL separates policies into two types: `USING` policies filter which existing rows are visible (reads and the "before" state of updates/deletes), and `WITH CHECK` policies validate which rows can be written (inserts and the "after" state of updates). They can differ, you might allow a tenant to read all their rows but restrict which rows they can create based on additional conditions.
+
+The standard pattern is straightforward: each tenant-scoped table carries a `tenant_id` column, and the `USING` policy specifies that a row is visible only when its `tenant_id` matches the current session's tenant context.
+
+### Setting the Tenant Context
+
+The tenant context is a session-level variable, set at the beginning of each request. The critical detail is *how* you set it:
+
+```sql
+-- Inside a transaction: scoped to this transaction only
+SET LOCAL app.current_tenant = 'tenant-uuid-here';
+
+-- Outside a transaction: persists for the entire connection lifetime
+SET app.current_tenant = 'tenant-uuid-here';
+```
+
+`SET LOCAL` is what you want. It's scoped to the current transaction and cleared automatically when the transaction ends. `SET` without `LOCAL` persists for the connection's lifetime, which becomes a data leak when you're using connection pooling. If two requests share a pooled connection and the second request doesn't set the variable, it inherits the first request's tenant context. Every test passes; the bug surfaces under load in production.
+
+The safe pattern is: acquire a connection, begin a transaction, `SET LOCAL` the tenant context, run queries, commit. The middleware does this once; every query inside the transaction operates as if the database only contains that tenant's rows.
+
+### The Isolation Guarantee
+
+The meaningful property here is what happens when something goes wrong. In application-layer isolation, a missing `WHERE` clause is the entire failure, rows from other tenants are returned, and the application has no way to know. With RLS, a missing `WHERE` clause returns only the current tenant's rows. The policy predicate is appended by the query planner regardless.
+
+This doesn't make application bugs impossible, but it changes their blast radius. The worst-case failure from an application bug is a user seeing wrong data within their own tenant. Cross-tenant exposure requires bypassing the database policy, which requires a different class of failure entirely.
+
+For products where tenant isolation is a compliance requirement, healthcare, finance, legal, this is not a subtle distinction. The difference between "we rely on application code to enforce isolation" and "isolation is enforced at the database layer" is material in security reviews and audit conversations.
+
+### Fail-Closed by Default
+
+What happens if the session variable isn't set at all? If you reference `current_setting('app.current_tenant')` and the variable doesn't exist, PostgreSQL raises an error, the query fails, no rows are returned. This is fail-closed behaviour, and it's the right default. A misconfigured request path that forgets to set the tenant context will surface as an error, not as a silent data leak.
+
+You can also call `current_setting('app.current_tenant', true)`, which returns `NULL` instead of erroring when the variable is missing. Since `tenant_id = NULL` evaluates to `NULL` (not `TRUE`), no rows match, also fail-closed, but silently. Both are safe. I prefer the error: explicit failures are easier to debug than empty result sets.
+
+### Ownership and FORCE
+
+A subtlety that's easy to miss: by default, table owners bypass RLS entirely. If your application connects as the role that owns the tables, RLS policies are silently ignored. You need both:
+
+```sql
+ALTER TABLE accounts ENABLE ROW LEVEL SECURITY;
+ALTER TABLE accounts FORCE ROW LEVEL SECURITY;
+```
+
+`FORCE` ensures the policy applies even to the table owner. Without it, your RLS setup has a silent hole that passes every integration test, because your test database role probably owns the tables too. Superusers bypass RLS even with `FORCE`, which matters for migration scripts and database maintenance, but those shouldn't be running through your application's connection pool.
+
+### Cross-Tenant Operations
+
+Enabling RLS creates an immediate question: what about operations that legitimately need to span tenants? Billing aggregation, platform analytics, support tooling, and data migrations all need a view of data that crosses tenant boundaries.
+
+The clean solution is a separate database role with explicit `BYPASSRLS` privileges, used only for these operations. The standard application role is subject to all RLS policies. The admin role bypasses them. They have separate credentials, separate connection pools, and separate operational contexts. An application server running user-facing requests cannot accidentally use admin-level access, the credentials aren't there.
+
+This enforces a discipline that most multi-tenant systems need anyway: cross-tenant operations should be explicit and intentional, not something that happens because a filter was forgotten.
+
+### The Operational Cost
+
+RLS has real tradeoffs. Policies live in the database schema, not in application code, which means they need to be versioned, reviewed in migrations, and understood by the team as part of the data model. A developer who doesn't know to look for RLS policies when debugging unexpected query behaviour will spend time confused. Migration ordering matters too, if you enable RLS on a table before creating its policy, there's a window where all rows become invisible. Enable and create the policy in the same migration, or create the policy first.
+
+Performance is generally not a concern for the common case. The policy predicate is an equality check on an indexed `tenant_id` column, the same cost as writing the `WHERE` clause yourself, which you would have done anyway. More complex policies involving subqueries or joins require more care with query planning, but they're also uncommon.
+
+Connection pooling is the area that requires the most operational attention. With PgBouncer in transaction mode, `SET LOCAL` works correctly, the variable is scoped to the transaction and cleared when the connection is returned to the pool. In statement mode, `SET LOCAL` has no effect because there's no transaction scope. If you're using statement-level pooling, RLS tenant context doesn't work without restructuring your pool configuration.
+
+### What It Doesn't Replace
+
+RLS handles the outer boundary: ensuring one tenant's data is invisible to another. It doesn't handle authorisation within a tenant, who within an organisation can approve a transaction, who can export data, what operations require elevated confirmation. Those remain application concerns.
+
+The correct mental model is layered: RLS is the guarantee that no bug in the application layer can produce cross-tenant exposure. RBAC and application-level checks provide finer-grained control within that boundary. Each layer does what it is suited for.
+
+A multi-tenant architecture with both is one where the worst-case failure of any single application bug is scoped. That's the right goal, not preventing all bugs, but ensuring that bugs have bounded consequences.
