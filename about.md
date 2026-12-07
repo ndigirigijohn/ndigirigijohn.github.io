@@ -1,6 +1,6 @@
 # About John Ndigirigi
 
-> Product Engineer, Full-stack & AI. John Ndigirigi is a product engineer (full-stack and AI) based in Nairobi, Kenya, working remotely with startups, product teams and agencies in the UK, Europe and the US. He builds and ships AI features and complete products, with product thinking, security and operations included, and sells fixed-price packages: AI Discovery Sessions, AI Feature Reviews, AI Feature Sprints, Product Builds, fractional engineering and team workshops. He also works white-label for agencies and through Toptal.
+> Product Engineer, Full-stack & AI. John Ndigirigi is a product engineer (full-stack and AI) based in Nairobi, Kenya, working remotely with startups, product teams and agencies worldwide, mainly in the UK, Europe and North America. He builds and ships AI features and complete products, with product thinking, security and operations included, and sells fixed-price packages: AI Discovery Sessions, AI Feature Reviews, AI Feature Sprints, Product Builds, fractional engineering and team workshops. He also works white-label for agencies and through Toptal.
 
 ## Experience
 
@@ -12,7 +12,7 @@ B2B SaaS for trade and industrial suppliers in the UK, Ireland and the US, from 
 
 - Built an AI pipeline that reads quote requests in any format (emails, PDFs, faxes, scans, spreadsheets, photos of handwritten lists, bills of quantities), matches each line to the supplier's catalogue and returns a complete quote in under a minute instead of hours of retyping.
 - Run an evaluation suite with accuracy gates on every change: every line item captured, 98% field accuracy and the correct source cited for 97% of lines in internal evaluation.
-- Kept AI away from the money: it only reads the request, while prices, fees, totals and unit conversions run in tested code from the supplier's own price lists and fee rules, and supplier pricing is never sent to a model. Every quote line links to its place in the source document, and a rep approves each quote before it goes to a customer or the ERP.
+- The AI only reads the request. Prices, fees, totals and unit conversions run in tested code from the supplier's own price lists and fee rules, and supplier pricing is never sent to a model. Every quote line links to its place in the source document, and a rep approves each quote before it goes to a customer or the ERP.
 - Architected a multi-tenant platform on AWS (ECS Fargate, RDS PostgreSQL with pgvector, CDK) with row-level security in the database and idempotent background jobs, so retries never create duplicate quotes or charges.
 - Test pricing and credit rules with property-based tests (fast-check) and run UI tests in real Chromium, WebKit and Firefox with Vitest, Playwright and axe-core, and ship one React codebase to web, iOS and Android (Capacitor) and desktop (Tauri).
 
@@ -79,4 +79,4 @@ Dec 2022 – Mar 2024 · UK (Remote)
 - LinkedIn: https://www.linkedin.com/in/ndigirigijohn/
 - GitHub: https://github.com/ndigirigijohn
 - X: https://x.com/ndigirigi__john
-- Location and hours: Nairobi, UTC+3 · Working with clients in the UK, Europe and the US · Full overlap with UK and EU hours
+- Location and hours: Nairobi, UTC+3 · Clients worldwide · Full overlap with UK and European hours, 4+ hours with the US

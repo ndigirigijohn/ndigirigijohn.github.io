@@ -27,7 +27,7 @@ Sign-in had to be secure in an app used by children, paid features had to sit be
 
 Instead of: Checking for specific store products in the app.
 
-RevenueCat entitlements describe what a user can access, not which product they bought. The app asks one question, whether the user has the entitlement, so the subscription products can change without touching every paid screen.
+RevenueCat entitlements describe what a user can access, whichever product they bought. The app asks one question, whether the user has the entitlement, so the subscription products can change without touching every paid screen.
 
 ### Automate the release path
 

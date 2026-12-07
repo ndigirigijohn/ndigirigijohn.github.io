@@ -4,16 +4,16 @@
 
 ## What I take on
 
-- **AI features for your clients:** Document extraction, assistants and agent workflows added to the products you already build, with evaluation and guardrails your clients can rely on.
-- **Full builds and overflow:** Web and mobile products end to end when your team is at capacity, built to your conventions and handed back cleanly.
-- **Technical review before you pitch:** A second opinion on scope, architecture and estimates for AI work, so you quote with confidence.
+- **AI features for your clients:** Document extraction, assistants and agent workflows added to the products you already build, tested and with guardrails in place.
+- **Full builds when you are at capacity:** Complete web and mobile products, built to your conventions and handed back with documentation.
+- **Technical review before you pitch:** A second opinion on scope, architecture and estimates for AI work before you send a quote.
 
 ## Terms
 
-- Your brand: I can work behind the scenes or join client calls as part of your team
-- Your process: your project management tools, repositories and standards
-- NDA and non-solicitation as standard. Your clients stay your clients
-- Start with one small paid project before committing to more
+- I can work behind the scenes or join client calls as part of your team
+- I use your project tools, repositories and coding standards
+- NDA and non-solicitation agreements as standard
+- We can start with one small paid project
 - Day rate from $400 / £300 / €350, or a fixed price per project that leaves room for the agency's margin
 
 ## Contact
@@ -23,4 +23,4 @@
 - LinkedIn: https://www.linkedin.com/in/ndigirigijohn/
 - GitHub: https://github.com/ndigirigijohn
 - X: https://x.com/ndigirigi__john
-- Location and hours: Nairobi, UTC+3 · Working with clients in the UK, Europe and the US · Full overlap with UK and EU hours
+- Location and hours: Nairobi, UTC+3 · Clients worldwide · Full overlap with UK and European hours, 4+ hours with the US

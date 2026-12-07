@@ -1,6 +1,6 @@
 # QuoteKamili: case study
 
-> Quote requests in any format become complete, priced quotes in under a minute, and every price is calculated in tested code rather than by the model.
+> Quote requests in any format become complete, priced quotes in under a minute, with every price calculated in tested code.
 
 - **Role:** Founder & Lead Engineer
 - **Period:** Sep 2026 – Present
@@ -16,10 +16,10 @@ The obvious shortcut is to hand the whole request to a language model. But a quo
 ## What was built
 
 - An AI pipeline that reads requests in any format (emails, PDFs, faxes, scans, spreadsheets, photos of handwritten lists, bills of quantities, several purchase orders in one file) and matches each line to the supplier's catalogue, including customers' own part numbers. Correct one once, and it sticks.
-- Pricing in tested code. Prices, totals, unit conversions and fees such as delivery, cutting and minimum-order charges come from the supplier's own price lists and fee rules, never from the model, and supplier pricing is never sent to one. Missing fees and prices that differ from a contract or list are flagged.
+- Pricing in tested code. Prices, totals, unit conversions and fees such as delivery, cutting and minimum-order charges come from the supplier's own price lists and fee rules in tested code, and supplier pricing is never sent to one. Missing fees and prices that differ from a contract or list are flagged.
 - Source tracing and review. Every quote line links to its place in the source document, and a rep approves each quote before it goes to a customer or the ERP.
 - Sending and export. An approved quote goes out as a branded PDF from the supplier's own email, phone or WhatsApp, with a notice when the customer opens it, or as an import file for their ERP.
-- Safe handling of customer documents. Text inside a document is treated as content, never as instructions, and every file is checked for malware and opened in isolation. Customer data never trains AI models, the service that reads requests keeps nothing afterwards, and data is stored and read in EU data centres, encrypted in transit and at rest.
+- Safe handling of customer documents. Text inside a document is only ever read as data, and every file is checked for malware and opened in isolation. Customer data never trains AI models, the service that reads requests keeps nothing afterwards, and data is stored and read in EU data centres, encrypted in transit and at rest.
 - A multi-tenant platform on AWS (ECS Fargate, RDS PostgreSQL with pgvector, CDK) with row-level security in the database.
 - Idempotent background jobs, so a retry never creates a duplicate quote or charge.
 - Property-based tests (fast-check) on pricing and credit rules, and UI tests in real Chromium, WebKit and Firefox across time zones with Vitest, Playwright and axe-core.
@@ -27,7 +27,7 @@ The obvious shortcut is to hand the whole request to a language model. But a quo
 
 ## Key decisions
 
-### The model reads; code prices
+### Prices calculated in code
 
 Instead of: Letting the model produce prices and totals.
 
@@ -39,11 +39,11 @@ Instead of: Sending quotes out automatically when extraction looks confident.
 
 Every quote line links to its place in the source document, so a rep can check each line against what the customer actually wrote. Nothing reaches a customer or the ERP until a rep approves it.
 
-### Document text is content, not instructions
+### Document text is read as data
 
 Instead of: Passing a document's text to the model as if it were part of the prompt.
 
-Customers' documents can contain anything, including text written to steer a model. QuoteKamili treats everything inside a document as content to read, never as instructions, and opens each file in isolation after a malware check. With prices outside the model's reach and a rep approving every quote, a hostile document can't change what a customer is charged.
+Customers' documents can contain anything, including text written to steer a model. QuoteKamili reads everything inside a document as data, ignores any instructions in it, and opens each file in isolation after a malware check. With prices outside the model's reach and a rep approving every quote, a hostile document can't change what a customer is charged.
 
 ### Tenant isolation in the database
 

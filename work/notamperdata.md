@@ -27,7 +27,7 @@ Instead of: Storing the responses themselves, on-chain or on a server.
 
 A SHA-256 hash identifies the data without revealing it, and any change to a response breaks the match. The responses stay in the researcher's Google account under their own access controls; the chain holds only the proof.
 
-### A Workspace add-on, not a separate service
+### A Google Workspace add-on
 
 Instead of: Cloud Functions that each researcher configures.
 

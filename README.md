@@ -37,4 +37,4 @@ Tell me what you're working on. I reply within one working day, and send a writt
 - [Book a 30-minute call](https://cal.com/ndigirigijohn/30min) · [Contact form](https://ndigirigijohn.github.io/contact/) · johnndigirigi01@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/ndigirigijohn/) · [GitHub](https://github.com/ndigirigijohn) · [X](https://x.com/ndigirigi__john)
 
-Nairobi, UTC+3 · Working with clients in the UK, Europe and the US · Full overlap with UK and EU hours
+Nairobi, UTC+3 · Clients worldwide · Full overlap with UK and European hours, 4+ hours with the US

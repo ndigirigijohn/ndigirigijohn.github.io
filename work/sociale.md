@@ -31,7 +31,7 @@ Instead of: A separate database for each cooperative.
 
 A database per tenant isolates data well, but migrations, backups and monitoring grow with every cooperative. PostgreSQL row-level security, forced on every tenant-scoped table with the tenant set per transaction, enforces isolation in the database, where an application bug can't bypass it. A new cooperative adds almost no operational cost.
 
-### Portable credentials that don't depend on a chain
+### Credentials that work without a blockchain
 
 Instead of: Anchoring member credentials to Cardano.
 
