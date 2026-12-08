@@ -25,6 +25,7 @@ Book an intro call: https://cal.com/ndigirigijohn/30min. Email: johnndigirigi01@
 - [Children's digital wellness app](https://ndigirigijohn.github.io/work/wellness-app.md): Separate iOS and Android experiences for parents, children and coaches, with secure sign-in, subscriptions and an automated path to TestFlight and Google Play.
 - [Sociale](https://ndigirigijohn.github.io/work/sociale.md): One platform for every cooperative, with each one's data isolated by the database, and LLM agents for board reporting, risk analysis and member support in production.
 - [Notamperdata](https://ndigirigijohn.github.io/work/notamperdata.md): A tamper-evident audit trail for research data, published on the Google Workspace Marketplace and maintained for two years, where only a hash ever leaves Google's infrastructure.
+- [Identity and credentials](https://ndigirigijohn.github.io/work/identity.md): earlier work on verifiable credentials, KERI, vLEI and Cardano
 
 ## About
 

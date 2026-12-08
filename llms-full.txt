@@ -16,7 +16,7 @@ Source: https://ndigirigijohn.github.io. Contact: https://cal.com/ndigirigijohn/
 
 Fixed-price packages. Each has a starting price; the fixed price for a project is agreed in writing after a 30-minute call. Prices are in USD, GBP and EUR.
 
-An AI Feature Sprint costs less than a month of employing a senior AI engineer in the US, UK or Europe, and there are no recruiting fees or notice periods.
+An AI Feature Sprint is one fixed price for a finished feature, with no recruiting fees, notice periods or ongoing salary.
 
 ### Packages
 
@@ -85,7 +85,7 @@ What you get:
 
 - A scoping workshop to find the smallest version that tests your idea
 - Web, iOS and Android from one TypeScript codebase, on AWS or your own cloud
-- Sign-in, payments, multi-tenancy and solid security basics
+- Sign-in, payments, multi-tenancy and security basics
 - CI/CD, monitoring and documentation for whoever works on it next
 
 #### Fractional Product Engineer
@@ -200,6 +200,17 @@ Yes. I work with clients directly, through Toptal, and white-label for agencies.
 
 ### Experience
 
+#### Product Engineer, Full-stack & AI, Independent
+
+Dec 2025 – Present · Remote
+
+My own practice: fixed-price AI and product engineering for startups, product teams and agencies, directly or through Toptal.
+
+- Accepted into Toptal's freelance network in June 2026 after its multi-stage technical screening.
+- Mobile Lead on a children's digital wellness app (Toptal client), Jul – Aug 2026: led mobile development in an 8-person team spanning backend, QA, DevOps and mobile, delivering separate iOS and Android experiences for parents, children and coaches in Expo React Native and TypeScript.
+- Built secure sign-in (one-time passcodes, Sign in with Apple, Sign in with Google) and in-app subscriptions with RevenueCat, gating paid features by entitlement.
+- Established the release pipeline: automated linting, type checks, tests and builds, with submission to TestFlight and Google Play through GitHub Actions and EAS.
+
 #### Founder & Lead Engineer, QuoteKamili
 
 Sep 2026 – Present · Remote
@@ -212,16 +223,6 @@ B2B SaaS for trade and industrial suppliers in the UK, Ireland and the US, from 
 - Architected a multi-tenant platform on AWS (ECS Fargate, RDS PostgreSQL with pgvector, CDK) with row-level security in the database and idempotent background jobs, so retries never create duplicate quotes or charges.
 - Test pricing and credit rules with property-based tests (fast-check) and run UI tests in real Chromium, WebKit and Firefox with Vitest, Playwright and axe-core, and ship one React codebase to web, iOS and Android (Capacitor) and desktop (Tauri).
 
-#### Full-stack & AI Engineer (Freelance), Toptal
-
-Jun 2026 – Present · Remote
-
-Accepted into Toptal's freelance network after its multi-stage technical screening.
-
-- Mobile Lead on a children's digital wellness app (Toptal client), Jul – Aug 2026: led mobile development in an 8-person team spanning backend, QA, DevOps and mobile, delivering separate iOS and Android experiences for parents, children and coaches in Expo React Native and TypeScript.
-- Built secure sign-in (one-time passcodes, Sign in with Apple, Sign in with Google) and in-app subscriptions with RevenueCat, gating paid features by entitlement.
-- Established the release pipeline: automated linting, type checks, tests and builds, with submission to TestFlight and Google Play through GitHub Actions and EAS.
-
 #### Lead Developer, Sociale
 
 Sep 2025 – May 2026 · Remote
@@ -229,7 +230,7 @@ Sep 2025 – May 2026 · Remote
 Multi-tenant platform for savings groups and credit unions across Africa (SACCOs, chamas, stokvels and ROSCAs).
 
 - Led a team and architected the platform: a Node.js REST API on PostgreSQL with row-level security, giving every cooperative fully isolated data without per-tenant infrastructure, plus a React admin dashboard and a React Native member app.
-- Integrated an AI credit-scoring engine and built LLM agents for board reporting, risk analysis and a multilingual member assistant, bringing agentic workflows into production financial software.
+- Integrated an AI credit-scoring engine and built LLM agents for board reporting, risk analysis and a multilingual member assistant, all running in production financial software.
 - Built portable Financial Passports that turn a member's verified contribution and repayment history into credentials they can take between institutions, and an on-chain cooperative treasury with multi-signature withdrawals.
 
 #### Identity Solutions Engineer, DIGN
@@ -251,7 +252,7 @@ Mar 2024 – Feb 2026 · Remote (part-time) · Open source
 Mar 2024 – Sep 2025 · Germany (Remote)
 
 - Built a no-code workflow platform in C# and .NET that lets organisations compose credential issuance, KYC verification and sign-in flows without writing code.
-- Delivered a fully client-side credential builder and an endorsement system whose credentials expire automatically, preventing misuse of stale endorsements.
+- Delivered a fully client-side credential builder and an endorsement system whose credentials expire automatically, so stale endorsements can't be misused.
 
 #### Software Engineer, DirectEd Development Foundation
 
@@ -338,7 +339,9 @@ Background jobs get retried after timeouts and failures. Every job is idempotent
 
 ### Results
 
-Requests that took hours of retyping become complete, priced quotes in under a minute, with 98% field accuracy and the correct source cited for 97% of lines in internal evaluation. Every price and fee comes from tested code, every line can be traced back to the customer's document, and nothing goes out without a rep's approval.
+Requests that took hours of retyping become complete, priced quotes in under a minute, with 98% field accuracy and the correct source cited for 97% of lines in internal evaluation.[^1] Every price and fee comes from tested code, every line can be traced back to the customer's document, and nothing goes out without a rep's approval.
+
+[^1]: Measured by QuoteKamili's internal evaluation suite, which runs with accuracy gates on every change.
 
 ## Children's digital wellness app: case study
 
@@ -468,6 +471,119 @@ Apps Script is Google Workspace's own extension mechanism: it reads Forms and Sh
 ### Results
 
 Published on the Google Workspace Marketplace and maintained as open source for two years, with a privacy guarantee that comes from the design: the data never leaves Google.
+
+## Identity and credentials work: John Ndigirigi
+
+> Earlier work on systems where data has to be provably correct: verifiable credentials, signed records and tamper-evident audit trails.
+
+### Main projects
+
+#### DIGN
+
+Identity Solutions Engineer · Dec 2025 – May 2026
+
+Integration and demo sites for enterprise partners on a KERI-based identity platform, covering supply chain provenance and onboarding against live AWS-hosted agents. Also wrote the partner integration docs and researched vLEI and GLEIF interoperability.
+
+- Live: https://keriauth.com/
+- Code: https://github.com/KERIAuth/
+
+#### Blocktrust Workflow
+
+Software Engineer · Feb 2025
+
+No-code workflow platform in C# and .NET that lets organisations compose credential issuance, KYC verification and sign-in flows without writing code.
+
+- Live: https://www.blocktrust.dev/workflow
+- Code: https://github.com/bsandmann/blocktrust.CredentialWorkflow/commits?author=ndigirigijohn
+
+#### Amana CE
+
+Lead Developer · 2025
+
+Cardano platform for financial cooperatives, with an on-chain treasury, multi-signature governance and tokenised member instruments in Aiken. Award winner at the African Blockchain Championship 2025, Cardano track.
+
+- Live: https://amana-dapp.vercel.app/
+- Code: https://github.com/Amana-CE
+
+### Other projects
+
+#### vLEI Chain Verifier
+
+Creator · 2026
+
+Python CLI that verifies a vLEI credential against its full trust chain, up to the GLEIF root.
+
+- Code: https://github.com/ndigirigijohn/vlei-chain-verifier
+
+#### TokenWell
+
+Creator & Maintainer · Dec 2025
+
+Instant test-token minting on Cardano's Preview and Preprod testnets.
+
+- Live: https://tokenwell.vercel.app/
+- Code: https://github.com/ndigirigijohn/TokenWell
+
+#### DirectEd × CATS Aiken Workshops
+
+Curriculum Author & Tutor · Oct – Dec 2025
+
+Self-paced Aiken smart contract course for CATS 2026 hackathon participants.
+
+- Code: https://github.com/ndigirigijohn/DirectEd-x-CATS-Aiken
+
+#### Cardano Common Scripts
+
+Creator & Maintainer · 2025
+
+Common Cardano operations as runnable snippets, in both Lucid Evolution and cardano-cli.
+
+- Live: https://cardano-common-scripts.vercel.app/
+- Code: https://github.com/ndigirigijohn/cardano-common-scripts
+
+#### Midrem
+
+Creator · Jun 2025
+
+Document-free identity and cross-border remittances with zero-knowledge proofs on Midnight.
+
+- Live: https://midrem.vercel.app/
+
+#### Blocktrust Badges
+
+Software Engineer · Sep 2024
+
+Professional endorsements as verifiable credentials that expire automatically.
+
+- Live: https://www.blocktrust.dev/webcredentials
+- Code: https://github.com/bsandmann/blocktrust.CredentialBadges/commits?author=ndigirigijohn
+
+#### Blocktrust Credential Builder
+
+Software Engineer · Jun 2024
+
+Fully client-side tool for creating DIDs and issuing verifiable credentials.
+
+- Live: https://www.blocktrust.dev/credentialbuilder
+- Code: https://github.com/ndigirigijohn/blocktrust.CredentialBuilder
+
+#### Uvecert
+
+Lead Developer · Mar 2024
+
+W3C verifiable academic credentials that students hold in their own wallets.
+
+- Live: https://uvecert.vercel.app/
+- Code: https://github.com/uvecert
+
+#### DirectEd Platform
+
+Software Engineer · Feb 2024
+
+Education platform training African developers in web development, blockchain and AI.
+
+- Live: https://www.directed.dev/
+- Code: https://github.com/DirectEd-Development/Directed-dapp
 
 ## Building Production AI Agent Workflows with LangGraph.js: Lessons from the Field
 

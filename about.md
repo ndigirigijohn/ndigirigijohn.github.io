@@ -4,6 +4,17 @@
 
 ## Experience
 
+### Product Engineer, Full-stack & AI, Independent
+
+Dec 2025 – Present · Remote
+
+My own practice: fixed-price AI and product engineering for startups, product teams and agencies, directly or through Toptal.
+
+- Accepted into Toptal's freelance network in June 2026 after its multi-stage technical screening.
+- Mobile Lead on a children's digital wellness app (Toptal client), Jul – Aug 2026: led mobile development in an 8-person team spanning backend, QA, DevOps and mobile, delivering separate iOS and Android experiences for parents, children and coaches in Expo React Native and TypeScript.
+- Built secure sign-in (one-time passcodes, Sign in with Apple, Sign in with Google) and in-app subscriptions with RevenueCat, gating paid features by entitlement.
+- Established the release pipeline: automated linting, type checks, tests and builds, with submission to TestFlight and Google Play through GitHub Actions and EAS.
+
 ### Founder & Lead Engineer, QuoteKamili
 
 Sep 2026 – Present · Remote
@@ -16,16 +27,6 @@ B2B SaaS for trade and industrial suppliers in the UK, Ireland and the US, from 
 - Architected a multi-tenant platform on AWS (ECS Fargate, RDS PostgreSQL with pgvector, CDK) with row-level security in the database and idempotent background jobs, so retries never create duplicate quotes or charges.
 - Test pricing and credit rules with property-based tests (fast-check) and run UI tests in real Chromium, WebKit and Firefox with Vitest, Playwright and axe-core, and ship one React codebase to web, iOS and Android (Capacitor) and desktop (Tauri).
 
-### Full-stack & AI Engineer (Freelance), Toptal
-
-Jun 2026 – Present · Remote
-
-Accepted into Toptal's freelance network after its multi-stage technical screening.
-
-- Mobile Lead on a children's digital wellness app (Toptal client), Jul – Aug 2026: led mobile development in an 8-person team spanning backend, QA, DevOps and mobile, delivering separate iOS and Android experiences for parents, children and coaches in Expo React Native and TypeScript.
-- Built secure sign-in (one-time passcodes, Sign in with Apple, Sign in with Google) and in-app subscriptions with RevenueCat, gating paid features by entitlement.
-- Established the release pipeline: automated linting, type checks, tests and builds, with submission to TestFlight and Google Play through GitHub Actions and EAS.
-
 ### Lead Developer, Sociale
 
 Sep 2025 – May 2026 · Remote
@@ -33,7 +34,7 @@ Sep 2025 – May 2026 · Remote
 Multi-tenant platform for savings groups and credit unions across Africa (SACCOs, chamas, stokvels and ROSCAs).
 
 - Led a team and architected the platform: a Node.js REST API on PostgreSQL with row-level security, giving every cooperative fully isolated data without per-tenant infrastructure, plus a React admin dashboard and a React Native member app.
-- Integrated an AI credit-scoring engine and built LLM agents for board reporting, risk analysis and a multilingual member assistant, bringing agentic workflows into production financial software.
+- Integrated an AI credit-scoring engine and built LLM agents for board reporting, risk analysis and a multilingual member assistant, all running in production financial software.
 - Built portable Financial Passports that turn a member's verified contribution and repayment history into credentials they can take between institutions, and an on-chain cooperative treasury with multi-signature withdrawals.
 
 ### Identity Solutions Engineer, DIGN
@@ -55,7 +56,7 @@ Mar 2024 – Feb 2026 · Remote (part-time) · Open source
 Mar 2024 – Sep 2025 · Germany (Remote)
 
 - Built a no-code workflow platform in C# and .NET that lets organisations compose credential issuance, KYC verification and sign-in flows without writing code.
-- Delivered a fully client-side credential builder and an endorsement system whose credentials expire automatically, preventing misuse of stale endorsements.
+- Delivered a fully client-side credential builder and an endorsement system whose credentials expire automatically, so stale endorsements can't be misused.
 
 ### Software Engineer, DirectEd Development Foundation
 

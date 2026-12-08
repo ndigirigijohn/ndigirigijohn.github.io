@@ -59,4 +59,6 @@ Background jobs get retried after timeouts and failures. Every job is idempotent
 
 ## Results
 
-Requests that took hours of retyping become complete, priced quotes in under a minute, with 98% field accuracy and the correct source cited for 97% of lines in internal evaluation. Every price and fee comes from tested code, every line can be traced back to the customer's document, and nothing goes out without a rep's approval.
+Requests that took hours of retyping become complete, priced quotes in under a minute, with 98% field accuracy and the correct source cited for 97% of lines in internal evaluation.[^1] Every price and fee comes from tested code, every line can be traced back to the customer's document, and nothing goes out without a rep's approval.
+
+[^1]: Measured by QuoteKamili's internal evaluation suite, which runs with accuracy gates on every change.

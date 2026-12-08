@@ -4,7 +4,7 @@
 
 Fixed-price packages. Each has a starting price; the fixed price for a project is agreed in writing after a 30-minute call. Prices are in USD, GBP and EUR.
 
-An AI Feature Sprint costs less than a month of employing a senior AI engineer in the US, UK or Europe, and there are no recruiting fees or notice periods.
+An AI Feature Sprint is one fixed price for a finished feature, with no recruiting fees, notice periods or ongoing salary.
 
 ## Packages
 
@@ -73,7 +73,7 @@ What you get:
 
 - A scoping workshop to find the smallest version that tests your idea
 - Web, iOS and Android from one TypeScript codebase, on AWS or your own cloud
-- Sign-in, payments, multi-tenancy and solid security basics
+- Sign-in, payments, multi-tenancy and security basics
 - CI/CD, monitoring and documentation for whoever works on it next
 
 ### Fractional Product Engineer
