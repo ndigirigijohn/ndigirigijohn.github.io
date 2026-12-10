@@ -1,6 +1,6 @@
 # About John Ndigirigi
 
-> Product Engineer, Full-stack & AI. John Ndigirigi is a product engineer (full-stack and AI) based in Nairobi, Kenya, working remotely with startups, product teams and agencies worldwide, mainly in the UK, Europe and North America. He builds and ships AI features and complete products, with product thinking, security and operations included, and sells fixed-price packages: AI Discovery Sessions, AI Feature Reviews, AI Feature Sprints, Product Builds, fractional engineering and team workshops. He also works white-label for agencies and through Toptal.
+> Product Engineer, Full-stack & AI. John Ndigirigi is a product engineer (full-stack and AI) based in Nairobi, Kenya, working remotely with startups, product teams and agencies worldwide, mainly in the UK, Europe and North America. He builds and ships AI features and complete products, with product thinking, security and operations included, and sells fixed-price packages: AI Discovery Sessions, AI Feature Reviews, AI Feature Pilots, AI Feature Sprints, Product Builds, fractional engineering and team workshops. He also works white-label for agencies and through Toptal.
 
 ## Experience
 
@@ -11,7 +11,7 @@ Dec 2025 – Present · Remote
 My own practice: fixed-price AI and product engineering for startups, product teams and agencies, directly or through Toptal.
 
 - Accepted into Toptal's freelance network in June 2026 after its multi-stage technical screening.
-- Mobile Lead on a children's digital wellness app (Toptal client), Jul – Aug 2026: led mobile development in an 8-person team spanning backend, QA, DevOps and mobile, delivering separate iOS and Android experiences for parents, children and coaches in Expo React Native and TypeScript.
+- Mobile Lead on a children's digital wellness app (US Toptal client), Jul – Aug 2026: led mobile development in an 8-person team spanning backend, QA, DevOps and mobile, delivering separate iOS and Android experiences for parents, children and coaches in Expo React Native and TypeScript.
 - Built secure sign-in (one-time passcodes, Sign in with Apple, Sign in with Google) and in-app subscriptions with RevenueCat, gating paid features by entitlement.
 - Established the release pipeline: automated linting, type checks, tests and builds, with submission to TestFlight and Google Play through GitHub Actions and EAS.
 
@@ -39,7 +39,7 @@ Multi-tenant platform for savings groups and credit unions across Africa (SACCOs
 
 ### Identity Solutions Engineer, DIGN
 
-Dec 2025 – May 2026 · Remote (contract, part-time)
+Dec 2025 – May 2026 · US (Remote, contract, part-time)
 
 - Built integration and demo sites for enterprise partners on a KERI-based identity platform, covering supply chain provenance and onboarding scenarios against live AWS-hosted agents.
 - Wrote the partner integration documentation and researched interoperability with the vLEI and GLEIF ecosystem.

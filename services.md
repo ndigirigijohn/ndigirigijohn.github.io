@@ -1,6 +1,6 @@
 # Services and pricing: John Ndigirigi
 
-> I build and ship AI products and features that are safe to put in front of customers.
+> Five years shipping production software, trusted by teams in the UK, Europe, the US and beyond.
 
 Fixed-price packages. Each has a starting price; the fixed price for a project is agreed in writing after a 30-minute call. Prices are in USD, GBP and EUR.
 
@@ -29,7 +29,7 @@ What you get:
 
 - **From:** $1,950 / £1,500 / €1,750
 - **Duration:** 1 week
-- **Payment:** Paid upfront
+- **Payment:** Paid upfront. Half the fee comes off a Sprint booked within 30 days
 - **Good fit:** Teams with an AI feature live or planned, and nobody in-house to review it.
 - **Details:** https://ndigirigijohn.github.io/services#ai-review
 
@@ -46,7 +46,7 @@ What you get:
 
 - **From:** $8,500 / £6,500 / €7,500
 - **Duration:** 4–6 weeks
-- **Payment:** Paid in milestones
+- **Payment:** Paid in three milestones. Stop after any milestone and keep everything built so far
 - **Good fit:** SaaS teams that want an AI feature live this quarter without hiring for it.
 - **Details:** https://ndigirigijohn.github.io/services#ai-sprint
 
@@ -59,11 +59,13 @@ What you get:
 - Automated tests that run on every change, including model and prompt updates
 - Monitoring, cost controls and a handover your team can maintain
 
+Smaller first step: the AI Feature Pilot, $3,900 / £2,950 / €3,450, 2 weeks. Two weeks to find out whether the feature will work for you: a working prototype on your own data, with its accuracy measured. Paid upfront. It's the Sprint's first step: continue within 30 days and its fee counts toward the Sprint.
+
 ### Product Build
 
 - **From:** $12,500 / £9,500 / €11,000
 - **Duration:** 6–10 weeks
-- **Payment:** Paid in milestones
+- **Payment:** Paid in milestones. Stop after any milestone and keep everything built so far
 - **Good fit:** Founders and companies with a validated idea who need a product people can use and pay for.
 - **Details:** https://ndigirigijohn.github.io/services#product-build
 
@@ -109,18 +111,19 @@ What you get:
 - For business teams, where AI pays off, what to build or buy, and the common mistakes
 - Exercises on your own codebase, documents or workflows
 - A written playbook your team keeps afterwards
+- Run by me: I also lead AI agent engineering training for developer cohorts
 
 ## Included in every engagement
 
 - **Product and business:** I start with the business case: who pays, what has to be true for it to work, and the smallest version that proves it. We agree the scope in writing before any code is written.
-- **Full-stack and AI engineering:** Web, mobile and back end on one TypeScript stack. AI features read and suggest, and tested code handles money and data.
+- **Full-stack and AI engineering:** Web, mobile and back end on one TypeScript stack. AI features are tested against real examples before launch and measured after it.
 - **Security:** Tenant isolation in the database, least-privilege access, secrets kept out of code, and AI features reviewed against the OWASP Top 10 for LLM applications.
 - **Operations:** Infrastructure as code on AWS, CI/CD, monitoring and cost controls, with support after launch.
 
 ## How it works
 
-1. **Intro call:** 30 minutes to talk through what you need and see if we are a good fit.
-2. **Written proposal:** Scope, milestones and a fixed price within two working days.
+1. **Free intro call:** 30 minutes on what you need. You leave with two or three specific suggestions, whether or not we work together.
+2. **Written proposal:** Scope, milestones and three options within two working days: a smaller start, the one I recommend, and one with support after launch, each at a fixed price.
 3. **Weekly demos:** A demo every week, a shared board, and code in your repository from the first day.
 4. **Handover:** Documentation, a walkthrough and two weeks of support after delivery.
 
@@ -132,11 +135,11 @@ Any time zone. I am in Nairobi (UTC+3) and keep my hours flexible. My working da
 
 **How is pricing set?**
 
-Each package has a starting price. After the intro call you get a fixed price for your scope. It only changes if the scope does, and you agree to that in writing first. A Discovery Session fee is credited in full to any package booked within 30 days.
+Each package has a starting price. After the intro call you get a fixed price for your scope. It only changes if the scope does, and you agree to that in writing first. A Discovery Session fee is credited in full to any package booked within 30 days, and half of an AI Feature Review fee comes off a Sprint booked within 30 days. A Pilot is the first step of a Sprint, so its fee counts toward the Sprint.
 
 **How do payments work?**
 
-Invoices in USD, GBP or EUR. Discovery Sessions, Reviews and workshops are paid upfront; Sprints and Builds are split into milestones; retainers are billed monthly in advance.
+Invoices in USD, GBP or EUR. Discovery Sessions, Reviews, Pilots and workshops are paid upfront; Sprints and Builds are split into milestones, and you can stop after any of them and keep the work; retainers are billed monthly in advance.
 
 **Who owns the code?**
 
